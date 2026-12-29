@@ -1,5 +1,11 @@
 # Changelog
 
+## 2026-12-29 — Project motion experience
+- Added opt-in muted seven-second previews for the two existing real demo videos with local genuine posters, explicit pause, automatic pause offscreen, error fallback and reduced-motion handling.
+- Preserved the existing full-video and SAP demo links; initial preview playback uses the original remote recordings until physical optimized clips are verified.
+- Added a read-only artifact pipeline and offline encoder for silent optimized clips; passed encoder test with a disposable test pattern and simulated media-state checks.
+- Pinned browser CI to Ubuntu 24.04 after the first runner failed before tests on Ubuntu 26.04. Final browser and real-media acceptance pending.
+
 ## 2026-12-29 — Brand refinement
 - Changed public brand to Yoshio Padilla and YP monogram; retained official full name and CV.
 - Added a repeatable browser smoke test and read-only CI; real-browser results still pending.

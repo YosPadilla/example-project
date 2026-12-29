@@ -1,0 +1,48 @@
+name: Prepare muted project previews
+on:
+  workflow_dispatch:
+    inputs:
+      mlandse_start:
+        description: 'Start of the mlandsE excerpt in seconds'
+        default: '0'
+        required: true
+      auditor_start:
+        description: 'Start of the auditor excerpt in seconds'
+        default: '0'
+        required: true
+  push:
+    branches: [main]
+    paths:
+      - 'tools/prepare_preview.py'
+      - '.github/workflows/prepare-previews.yml'
+permissions:
+  contents: read
+jobs:
+  prepare:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: |
+          command -v ffmpeg || (sudo apt-get update && sudo apt-get install -y ffmpeg)
+      - name: Download pinned owner-provided recordings
+        run: |
+          curl --fail --location --retry 2 --output "$RUNNER_TEMP/mlandse.mp4" "https://raw.githubusercontent.com/YosPadilla/mlandsE/f970af80c73cfd57263e4473370b52a323a1947a/docs/media/mlandsE-demo-final-con-musica.mp4"
+          curl --fail --location --retry 2 --output "$RUNNER_TEMP/auditor.mp4" "https://raw.githubusercontent.com/YosPadilla/electronic-customs-records-auditor-demo/4e7ef8f0612a2a35d506bb15af594317597a552a/docs/media/electronic-customs-records-auditor-demo.mp4"
+          test "$(git hash-object "$RUNNER_TEMP/mlandse.mp4")" = 28efec1ee1be4db2826eada1d56ffb3a6af28862
+          test "$(git hash-object "$RUNNER_TEMP/auditor.mp4")" = 398ec22816671ef602f793dd2acc3e8bd648820b
+      - name: Encode silent seven-second excerpts for review
+        env:
+          M_START: ${{ inputs.mlandse_start || '0' }}
+          A_START: ${{ inputs.auditor_start || '0' }}
+        run: |
+          python tools/prepare_preview.py "$RUNNER_TEMP/mlandse.mp4" preview-artifacts/mlandse-preview.mp4 --start "$M_START"
+          python tools/prepare_preview.py "$RUNNER_TEMP/auditor.mp4" preview-artifacts/auditor-preview.mp4 --start "$A_START"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: muted-project-previews
+          path: preview-artifacts/
+          if-no-files-found: error

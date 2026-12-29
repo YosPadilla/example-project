@@ -312,32 +312,134 @@
   });
 
 
-  // Project videos are loaded only when the visitor chooses to play.
+  // Genuine project excerpts: load on request, always silent, loop only with motion enabled.
   const projectVideos = [...document.querySelectorAll('.project-video')];
-  document.querySelectorAll('[data-play-video]').forEach(button => {
-    button.addEventListener('click', async () => {
-      const video = document.getElementById(button.dataset.playVideo);
-      if (!video) return;
-      try { await video.play(); }
-      catch { video.controls = true; video.closest('.project-video-media').querySelector('.project-video-error').hidden = false; }
+  const previewStates = new Map();
+  const previewButtons = [...document.querySelectorAll('[data-play-video]')];
+
+  function updatePreview(video, status) {
+    const state = previewStates.get(video);
+    const playing = status === 'playing';
+    const loading = status === 'loading';
+    state.media.classList.toggle('preview-playing', playing);
+    state.media.classList.toggle('preview-loading', loading);
+    state.error.hidden = status !== 'error';
+    previewButtons.filter(button => button.dataset.playVideo === video.id).forEach(button => {
+      const label = playing ? 'Pausar vista previa' : loading ? 'Cancelar carga' : status === 'error' ? 'Reintentar vista previa' : 'Reproducir vista previa';
+      button.setAttribute('aria-pressed', String(playing || loading));
+      const title = button.querySelector('strong');
+      if (title) {
+        title.textContent = label;
+        button.querySelector('.project-play__icon').textContent = playing || loading ? 'Ⅱ' : '▶';
+      } else button.textContent = label;
     });
-  });
+  }
+
+  function pausePreview(video, status = 'idle') {
+    const state = previewStates.get(video);
+    if (!state) return;
+    const cancelLoad = state.active && state.media.classList.contains('preview-loading');
+    state.request += 1;
+    state.active = false;
+    video.pause();
+    if (cancelLoad && status !== 'error') {
+      video.removeAttribute('src');
+      video.load();
+      state.poster.hidden = false;
+    }
+    updatePreview(video, status);
+  }
+
+  async function playPreview(video) {
+    const state = previewStates.get(video);
+    if (!state) return;
+    if (state.active) { pausePreview(video); return; }
+    projectVideos.forEach(other => { if (other !== video && previewStates.get(other)?.active) pausePreview(other); });
+    state.active = true;
+    const request = ++state.request;
+    video.muted = true;
+    video.defaultMuted = true;
+    updatePreview(video, 'loading');
+    if (!video.getAttribute('src') || video.error) {
+      video.src = video.dataset.previewSrc;
+    }
+    if (video.currentTime >= state.seconds) video.currentTime = 0;
+    try {
+      await video.play();
+      if (request !== state.request) return;
+      if (!state.active) video.pause();
+    } catch {
+      if (request === state.request && state.active) {
+        state.poster.hidden = false;
+        pausePreview(video, 'error');
+      }
+    }
+  }
+
+  previewButtons.forEach(button => { button.hidden = false; });
   projectVideos.forEach(video => {
     const media = video.closest('.project-video-media');
-    const playButton = media.querySelector('.project-play');
-    video.addEventListener('play', () => {
-      playButton.hidden = true;
-      media.querySelector('.project-video-error').hidden = true;
-      projectVideos.forEach(other => { if (other !== video) other.pause(); });
+    const state = {
+      media, error: media.querySelector('.project-video-error'),
+      poster: media.querySelector('.project-video-poster'),
+      seconds: Number(video.dataset.previewSeconds) || 7,
+      active: false, request: 0
+    };
+    previewStates.set(video, state);
+    video.addEventListener('playing', () => {
+      if (!state.active) { video.pause(); return; }
+      state.poster.hidden = true;
+      updatePreview(video, 'playing');
     });
-    video.addEventListener('ended', () => {
-      playButton.hidden = false;
-      playButton.querySelector('strong').textContent = 'Volver a reproducir';
+    video.addEventListener('waiting', () => { if (state.active) updatePreview(video, 'loading'); });
+    video.addEventListener('pause', () => {
+      if (!state.active || !video.paused || video.ended) return;
+      state.active = false;
+      updatePreview(video, 'idle');
     });
+    const finishExcerpt = () => {
+      if (!state.active) return;
+      if (motionPreference.matches) {
+        pausePreview(video);
+        video.currentTime = 0;
+        state.poster.hidden = false;
+      } else {
+        video.currentTime = 0;
+        if (video.paused) video.play().catch(() => pausePreview(video, 'error'));
+      }
+    };
+    video.addEventListener('timeupdate', () => {
+      if (video.currentTime >= state.seconds) finishExcerpt();
+    });
+    video.addEventListener('ended', finishExcerpt);
     video.addEventListener('error', () => {
-      playButton.hidden = true;
-      media.querySelector('.project-video-error').hidden = false;
+      state.poster.hidden = false;
+      pausePreview(video, 'error');
     });
+    video.addEventListener('volumechange', () => { if (!video.muted) video.muted = true; });
+  });
+
+  previewButtons.forEach(button => {
+    button.addEventListener('click', () => {
+      const video = document.getElementById(button.dataset.playVideo);
+      if (!video) return;
+      if (!previewStates.get(video).active && !button.classList.contains('project-play')) {
+        video.scrollIntoView({ block: 'center', behavior: 'instant' });
+      }
+      playPreview(video);
+    });
+  });
+  const previewObserver = new IntersectionObserver(entries => {
+    entries.forEach(entry => {
+      if (!entry.isIntersecting && previewStates.get(entry.target).active) pausePreview(entry.target);
+    });
+  }, { threshold: 0.05 });
+  projectVideos.forEach(video => previewObserver.observe(video));
+  document.addEventListener('visibilitychange', () => {
+    if (document.hidden) projectVideos.forEach(video => { if (previewStates.get(video)?.active) pausePreview(video); });
+  });
+  motionPreference.addEventListener('change', event => {
+    if (event.matches) projectVideos.forEach(video => { if (previewStates.get(video)?.active) pausePreview(video); });
   });
 
   // ===== SCROLLSPY (Nav activo) =====
@@ -398,6 +500,9 @@
 
       card.classList.toggle("is-hidden", !match);
       card.hidden = !match;
+      if (!match) card.querySelectorAll('.project-video').forEach(video => {
+        if (previewStates.get(video)?.active) pausePreview(video);
+      });
       if (match) shown++;
     });
 

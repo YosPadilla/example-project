@@ -5,6 +5,8 @@ from pathlib import Path
 from threading import Thread
 from playwright.sync_api import sync_playwright
 import os
+import subprocess
+import tempfile
 
 ROOT = Path(__file__).resolve().parents[1]
 ARTIFACTS = ROOT / "qa-artifacts"
@@ -12,7 +14,13 @@ ARTIFACTS.mkdir(exist_ok=True)
 server = ThreadingHTTPServer(("127.0.0.1", 0), partial(SimpleHTTPRequestHandler, directory=str(ROOT)))
 Thread(target=server.serve_forever, daemon=True).start()
 url = f"http://127.0.0.1:{server.server_port}/"
+fixture_dir = tempfile.TemporaryDirectory(prefix=".qa-media-", dir=ROOT)
+fixture = Path(fixture_dir.name) / "test-pattern.webm"
 try:
+    subprocess.run(["ffmpeg", "-nostdin", "-loglevel", "error", "-f", "lavfi", "-i",
+                    "testsrc2=size=320x180:rate=24", "-t", "8", "-an", "-c:v",
+                    "libvpx", "-b:v", "200k", str(fixture)], check=True)
+    fixture_url = fixture.relative_to(ROOT).as_posix()
     with sync_playwright() as p:
         browser = p.chromium.launch()
         for width in (360, 768, 1440):
@@ -79,9 +87,32 @@ try:
                 page.screenshot(path=str(ARTIFACTS / f"bi-{width}-{motion}.png"))
                 page.locator("#prefillBtn").click()
                 assert page.locator("#cfMsg").input_value()
+                # The fixture verifies real browser playback; it is not project media.
+                videos = page.locator(".project-video")
+                assert videos.count() == 2
+                assert all(v.get_attribute("src") is None for v in videos.all())
+                assert all(v.get_attribute("poster") for v in videos.all())
+                video = videos.first
+                video.evaluate("(v, src) => { v.dataset.previewSrc = src; }", fixture_url)
+                play = page.locator(".project-play").first
+                play.click()
+                page.wait_for_function("!document.querySelector('.project-video').paused && document.querySelector('.project-video').currentTime > 0")
+                assert video.evaluate("(v) => v.muted")
+                video.evaluate("(v) => { v.currentTime = 7.1; }")
+                if motion == "reduce":
+                    page.wait_for_function("document.querySelector('.project-video').paused && document.querySelector('.project-video-poster').hidden === false")
+                else:
+                    page.wait_for_function("!document.querySelector('.project-video').paused && document.querySelector('.project-video').currentTime < 2")
+                    play.click()
+                    assert video.evaluate("(v) => v.paused")
+                play.click()
+                page.wait_for_function("!document.querySelector('.project-video').paused")
+                page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
+                page.wait_for_function("document.querySelector('.project-video').paused")
                 assert not errors, errors
                 print(f"PASS: {width}px, {motion}; layout, navigation, projects, gallery, six BI tabs, contact")
                 context.close()
         browser.close()
 finally:
     server.shutdown()
+    fixture_dir.cleanup()
