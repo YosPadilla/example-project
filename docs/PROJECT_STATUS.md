@@ -21,8 +21,13 @@ Last updated: 2026-12-29 (Mexico City).
 - Limitation: local Chromium executable was missing; real browser rendering at 360/768/1440px, actual media playback, external asset availability and comprehensive accessibility checks remain pending. The DOM simulation does not replace browser testing. GitHub Pages is disabled for the lab; no deployment performed.
 - Phase 1 is not yet accepted as complete. Review the updated lab in a real browser and fix any visual or interaction regressions before closing; do not start Phase 2 without owner approval.
 
+## Phase 1 — follow-up
+- Owner requested public brand “Yoshio Padilla” (including YP monogram). Changed navigation, hero, title/social metadata and footer; retained legal full name in existing metadata and CV.
+- Added repeatable Playwright browser smoke checks at 360/768/1440px in both motion preferences and a read-only GitHub Actions workflow; no production deployment. The test script compiles, but browser execution has not yet been confirmed. Local Chromium remains unavailable.
+- Owner approved beginning Phase 2 with browser review still pending. Preserve the Phase 1 acceptance caveat until screenshots and real-browser results are reviewed.
+
 ## Next approved scope
-Phase 1 browser QA only (360, 768 and 1440px, normal and reduced motion, keyboard/focus, live external resources). Production remains read only.
+Phase 2 motion experience, with Phase 1 browser acceptance tracked separately. Production remains read only.
 
 ## Backlog
 - Phase 2: record or obtain cleared demo clips and optimize them.

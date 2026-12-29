@@ -6,7 +6,7 @@ Goal: a distinctive corporate bilingual portfolio for an early-career engineerin
 
 Constraints: lab only; preserve published site and external project repos; original blue-led design; genuine project footage and optional incremental event photos; no confidential material. Public repository, so keep notes limited to public project requirements.
 
-Current checkpoint: Phase 1 visual changes are implemented; static and simulated interaction checks passed, but real-browser QA is still required. Do not start Phase 2 until Phase 1 is accepted and the owner approves.
+Current checkpoint: Phase 1 visual changes are implemented; static and simulated interaction checks passed, but real-browser QA is still required. The owner approved starting Phase 2 while browser QA remains tracked separately. Public brand is Yoshio Padilla (YP).
 
 Stack: static HTML, CSS, JS on GitHub Pages-compatible paths. Keep existing media/demo links. Data catalog is planned for progressive gallery; it currently has no entries and is not wired to the page.
 

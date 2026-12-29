@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-29 — Brand refinement
+- Changed public brand to Yoshio Padilla and YP monogram; retained official full name and CV.
+- Added a repeatable browser smoke test and read-only CI; real-browser results still pending.
+
 ## 2026-12-29 — Visual identity
 - Applied the Enterprise Blue visual system across the hero, navigation, projects, BI workspace and supporting sections.
 - Retained existing media, links, navigation ids, project and BI case content; highlighted the three enterprise projects.
