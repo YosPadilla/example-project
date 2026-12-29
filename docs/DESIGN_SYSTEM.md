@@ -1,6 +1,6 @@
 # Design direction
 
-Status: proposed tokens; not applied to the existing stylesheet.
+Status: Enterprise Blue tokens applied in Phase 1; browser acceptance pending.
 
 Identity: corporate, analytical, modern and distinctly personal. Use the existing auditor demo as a visual reference for the blue-led style; retain useful animations from the portfolio without duplicating another person's design.
 
@@ -15,7 +15,7 @@ Identity: corporate, analytical, modern and distinctly personal. Use the existin
 | Light surface | #F8FAFC |
 | Dark text | #14243A |
 
-Typography: system sans-serif initially; evaluate a single self-hosted or system family before adding external fonts. Use 4/8px spacing, readable type, restrained shadows and 12–20px corners. Prefer an editorial or bento layout with clear labels, not excessive badges.
+Typography: retain the existing Inter (interface and body) and Cormorant Garamond (editorial headlines) web fonts; removed the third Outfit family. System fallbacks remain available. Use 4/8px spacing, readable type, restrained shadows and 12–20px corners. Prefer an editorial or bento layout with clear labels, not excessive badges.
 
 Hero: name, professional focus, brief value statement and CV/contact actions. Prefer real project visuals over generic stock art. Project cards: problem, outcome and a clear demo action. Gallery: authentic evidence, captions and dates only where confirmed.
 

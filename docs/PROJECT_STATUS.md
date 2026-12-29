@@ -13,8 +13,16 @@ Last updated: 2026-12-29 (Mexico City).
 - Browser, visual, JavaScript interaction and end-to-end tests are pending; do not claim runtime equivalence from checksum validation alone.
 - GitHub access and lab identity verified. No deployment or change to official site requested.
 
+## Phase 1 — implemented; browser acceptance pending
+- Owner approved the Enterprise Blue identity on 2026-12-29. Updated the hero (name, stable value statement, animated focus), portrait frame, navigation, corporate palette, editorial project hierarchy, BI workspace, and shared component surfaces.
+- Kept the static stack, all previous navigation ids, project/demo/CV links, media URLs, six projects and six BI cases. The font stylesheet now requests Inter and Cormorant Garamond only. No new photos, video or business claims.
+- Added keyboard access for image galleries, a skip link, mobile-menu Escape, visible focus and reduced-motion handling (including typewriter and reveal). Filtered cards are hidden from keyboard navigation as well as visually.
+- Verified: baseline HTML/CSS/JS Git blob hashes before edits; all original link/resource references retained (except intentionally changed font stylesheet and CSS/JS cache keys); local assets and gallery paths resolve; JS syntax and CSS block balance; core palette contrast 5.17–16.86:1. DOM simulation against the real HTML structure passed filters, accordions, image navigation/keyboard, six BI tabs and views, mobile menu, contact prefill/copy, simulated media events, and motion preference changes.
+- Limitation: local Chromium executable was missing; real browser rendering at 360/768/1440px, actual media playback, external asset availability and comprehensive accessibility checks remain pending. The DOM simulation does not replace browser testing. GitHub Pages is disabled for the lab; no deployment performed.
+- Phase 1 is not yet accepted as complete. Review the updated lab in a real browser and fix any visual or interaction regressions before closing; do not start Phase 2 without owner approval.
+
 ## Next approved scope
-Phase 1 only after owner approval: inspect existing HTML/CSS/JS; implement original blue-led corporate visual identity. Maintain current anchors, project/demo links, CV links and Power BI tabs; keep accessibility and reduced-motion support. Check narrow and wide screens and record results.
+Phase 1 browser QA only (360, 768 and 1440px, normal and reduced motion, keyboard/focus, live external resources). Production remains read only.
 
 ## Backlog
 - Phase 2: record or obtain cleared demo clips and optimize them.

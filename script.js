@@ -4,7 +4,10 @@
   const y = document.getElementById("year");
   if (y) y.textContent = new Date().getFullYear();
 
+  const motionPreference = window.matchMedia("(prefers-reduced-motion: reduce)");
+
   // Scroll Reveal Observer
+  document.documentElement.classList.add("motion-ready");
   const revealEls = document.querySelectorAll("[data-reveal]");
   const io = new IntersectionObserver((entries) => {
     entries.forEach((e) => {
@@ -13,8 +16,14 @@
         io.unobserve(e.target);
       }
     });
-  }, { threshold: 0.12 });
-  revealEls.forEach(el => io.observe(el));
+  }, { threshold: 0.01 });
+  revealEls.forEach(el => {
+    if (motionPreference.matches) el.classList.add("revealed");
+    else io.observe(el);
+  });
+  motionPreference.addEventListener("change", event => {
+    if (event.matches) revealEls.forEach(el => { el.classList.add("revealed"); io.unobserve(el); });
+  });
 
   // --- LOGIC SCROLL PROGRESS BAR ---
   const scrollBar = document.getElementById('scrollBar');
@@ -52,6 +61,9 @@
       burger.setAttribute("aria-expanded", String(!open));
       mobileNav.hidden = open;
     });
+    mobileNav.addEventListener("keydown", event => {
+      if (event.key === "Escape") { burger.setAttribute("aria-expanded", "false"); mobileNav.hidden = true; burger.focus(); }
+    });
     mobileNav.querySelectorAll("a").forEach(a => {
       a.addEventListener("click", () => {
         burger.setAttribute("aria-expanded", "false");
@@ -65,12 +77,13 @@
     this.txtElement = txtElement;
     this.words = JSON.parse(words);
     this.txt = '';
+    this.isDeleting = false;
     this.wordIndex = 0;
     this.wait = parseInt(wait, 10);
     this.type();
-    this.isDeleting = false;
   };
   TypeWriter.prototype.type = function() {
+    if (motionPreference.matches) { this.txtElement.textContent = this.words[0]; return; }
     const current = this.wordIndex % this.words.length;
     const fullTxt = this.words[current];
 
@@ -80,7 +93,7 @@
       this.txt = fullTxt.substring(0, this.txt.length + 1);
     }
 
-    this.txtElement.innerHTML = this.txt;
+    this.txtElement.textContent = this.txt;
 
     let typeSpeed = 100;
     if (this.isDeleting) typeSpeed /= 2;
@@ -93,12 +106,20 @@
       this.wordIndex++;
       typeSpeed = 500;
     }
-    setTimeout(() => this.type(), typeSpeed);
+    this.timer = setTimeout(() => this.type(), typeSpeed);
   };
+
+  TypeWriter.prototype.stop = function() { clearTimeout(this.timer); };
 
   const txtElement = document.querySelector('.txt-type');
   if (txtElement) {
-    new TypeWriter(txtElement, txtElement.getAttribute('data-words'), txtElement.getAttribute('data-wait'));
+    let writer;
+    const startTyping = () => { writer = new TypeWriter(txtElement, txtElement.dataset.words, txtElement.dataset.wait); };
+    if (!motionPreference.matches) startTyping();
+    motionPreference.addEventListener("change", event => {
+      if (event.matches) { writer?.stop(); txtElement.textContent = JSON.parse(txtElement.dataset.words)[0]; }
+      else startTyping();
+    });
   }
 
   // ===== LIGHTBOX PRO =====
@@ -230,6 +251,12 @@
 
     // Lightbox trigger (solo imagen, flechas solo cambian imagen)
     if (imgEl) {
+      imgEl.tabIndex = 0;
+      imgEl.setAttribute("role", "button");
+      imgEl.setAttribute("aria-label", "Ampliar imagen: " + title);
+      imgEl.addEventListener("keydown", e => {
+        if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLightbox(images, title, idx); }
+      });
       imgEl.addEventListener("click", (e) => {
         e.stopPropagation();
         openLightbox(images, title, idx);
@@ -370,6 +397,7 @@
       const match = (filter === "all") ? true : cats.includes(filter);
 
       card.classList.toggle("is-hidden", !match);
+      card.hidden = !match;
       if (match) shown++;
     });
 
@@ -425,7 +453,7 @@
 
       if (!open) {
         // Pequeño scroll para que el usuario vea el panel abierto
-        setTimeout(() => card.scrollIntoView({ behavior: "smooth", block: "start" }), 120);
+        setTimeout(() => card.scrollIntoView({ behavior: motionPreference.matches ? "instant" : "smooth", block: "start" }), 120);
       }
     });
   });

@@ -12,9 +12,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
 
-  <link rel="stylesheet" href="styles.css?v=20261216-videos-2" />
+  <link rel="stylesheet" href="styles.css?v=20261229-identity" />
 
   <link rel="canonical" href="https://yospadilla.github.io/">
   <meta name="twitter:card" content="summary">
@@ -24,6 +24,7 @@
 </head>
 
 <body>
+  <a class="skipLink" href="#inicio">Saltar al contenido</a>
   <div class="scrollProgressContainer">
     <div class="scrollProgressBar" id="scrollBar"></div>
     <div class="scrollProgressText" id="scrollText">0%</div>
@@ -43,7 +44,7 @@
         <span class="brand__text">Yoshio González</span>
       </a>
 
-      <nav class="nav">
+      <nav class="nav" aria-label="Navegación principal">
         <a class="nav__link" href="#proyectos">Proyectos</a>
         <a class="nav__link" href="#power-bi">Power BI</a>
         <a class="nav__link" href="#trayectoria">Trayectoria</a>
@@ -63,7 +64,7 @@
         <a class="btn btn--gold btn--sm" href="#contacto">Contacto</a>
       </div>
 
-      <button class="burger" aria-label="Menú" aria-expanded="false" type="button">
+      <button class="burger" aria-label="Menú" aria-expanded="false" aria-controls="mobileNav" type="button">
         <span></span><span></span><span></span>
       </button>
     </div>
@@ -77,16 +78,20 @@
     </div>
   </header>
 
-  <main id="inicio">
+  <main id="inicio" tabindex="-1">
     <section class="hero wrap">
       <div class="hero__left">
         <div class="pill shinyPill fade-in-up delay-100">Ing. en Sistemas • Carrera concluida • Título en trámite</div>
 
-        <h1 class="hero__title fade-in-up delay-200">
-          Tecnología aplicada a <br />
-          <span class="txt-type" data-wait="2000" data-words='["Business Intelligence", "Inteligencia Artificial", "Análisis de Datos", "Procesos Empresariales"]'></span>
-          <span class="cursor">|</span>
-        </h1>
+        <h1 class="hero__title fade-in-up delay-200">Yoshio González</h1>
+        <p class="hero__statement fade-in-up delay-200">Tecnología que transforma la operación empresarial.</p>
+        <div class="hero__focus fade-in-up delay-300">
+          <span class="hero__focusLabel">Ingeniería aplicada a</span>
+          <span class="hero__focusText">
+            <span class="txt-type" aria-hidden="true" data-wait="2200" data-words='["Business Intelligence", "Inteligencia Artificial", "Análisis de Datos", "Procesos Empresariales"]'>Business Intelligence</span><span class="cursor" aria-hidden="true">|</span>
+            <span class="sr-only">Business Intelligence, inteligencia artificial, análisis de datos y procesos empresariales</span>
+          </span>
+        </div>
 
         <p class="hero__subtitle fade-in-up delay-300">Soy Yoshio Alberto González Padilla, egresado de Ingeniería en Sistemas Computacionales. He participado en proyectos de ventas, producción y comercio exterior con Power BI, Python, SAP e IA generativa como herramienta de desarrollo. Combino esta experiencia tecnológica con gestión de inventarios, manufactura y supervisión de personal.</p>
 
@@ -191,7 +196,7 @@
  <source src="https://raw.githubusercontent.com/YosPadilla/mlandsE/main/docs/media/mlandsE-demo-final-con-musica.mp4" type="video/mp4"><a href="https://raw.githubusercontent.com/YosPadilla/mlandsE/main/docs/media/mlandsE-demo-final-con-musica.mp4">Abrir el video de mlandsE</a></video>
  <button class="project-play" type="button" data-play-video="video-mlandse" aria-label="Reproducir demo de mlandsE"><span class="project-play__icon" aria-hidden="true">▶</span><span><strong>Reproducir demo</strong><small>4:44 · Recorrido con música</small></span></button>
  </div><p class="project-video-note">Video del proyecto · <a href="https://raw.githubusercontent.com/YosPadilla/mlandsE/main/docs/media/mlandsE-demo-final-con-musica.mp4" target="_blank" rel="noreferrer">Abrir video ↗</a></p><p class="project-video-error" role="status" hidden>No se pudo cargar el video. Puedes abrirlo con el enlace superior.</p></div><div class="projInfo"><p class="bi-eyebrow">Residencia profesional · Proyecto de titulación</p><h3 class="projTitle">mlandsE</h3><p class="projDesc">Diseñé y desarrollé una aplicación para conectar cada guía con sus documentos y la persona responsable. Levanté los requerimientos con Compras y Logística e integré registro, asignación, validación documental, avisos y reportes.</p><div class="projTags"><span class="tag">Power Apps · Power Fx</span><span class="tag">SharePoint</span><span class="tag">Power Automate</span></div><p class="stackHint">Alcance previsto: aproximadamente 30 usuarios. El repositorio explica la implementación y su evidencia.</p><div class="projActions"><a class="miniBtn" href="https://github.com/YosPadilla/mlandsE">Explorar proyecto</a><button class="miniBtn" type="button" data-play-video="video-mlandse">Reproducir video</button></div></div>
-</article><article class="projectCard" data-project data-title="Automatización de materiales SAP" data-cats="automation" data-images="assets/sap-mm01.webp"><div class="projMedia"><img class="projImg" src="assets/sap-mm01.webp" alt="Demo de SAP con la transacción MM01 y el lote de materiales" loading="lazy"></div><div class="projInfo"><div class="projTop"><h3 class="projTitle">Automatización de materiales SAP</h3><div class="projActions"><a class="miniBtn" href="https://yospadilla.github.io/sap-material-master-automation-demo/" target="_blank" rel="noreferrer">Abrir demo interactiva ↗</a><a class="miniBtn" href="https://github.com/YosPadilla/sap-material-master-automation-demo" target="_blank" rel="noreferrer">GitHub</a></div></div><p class="projDesc">Automatización por lotes de creación y actualización de materiales, con validación de entradas y trazabilidad.</p><div class="projTags"><span class="tag tag--data">Python</span><span class="tag tag--data">SAP GUI Scripting</span><span class="tag tag--data">MM01 / MM02</span></div><button class="caseBtn" type="button" aria-expanded="false"><span>Caso de estudio</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="casePanel" hidden><div class="caseGrid"><div class="caseBlock"><h4>Contexto</h4><p>Proceso recurrente de mantenimiento de datos maestros en SAP.</p></div><div class="caseBlock"><h4>Mi aportación</h4><p>Desarrollé el flujo con Python y SAP GUI Scripting para MM01/MM02, con validación de datos, identificación de inconsistencias e interfaz gráfica. La referencia operativa fue de más de 100 materiales en aproximadamente 10 minutos, frente a 90 minutos manuales.</p></div><div class="caseBlock"><h4>Aplicación</h4><p>La demo pública reconstruye el proceso con datos ficticios y no se conecta a SAP.</p></div></div></div></div></article><article class="projectCard" data-project data-title="Auditor de expedientes electrónicos" data-cats="automation"><div class="projMedia project-video-media"><div class="project-video-wrap">
+</article><article class="projectCard projectCard--featured" data-project data-title="Automatización de materiales SAP" data-cats="automation" data-images="assets/sap-mm01.webp"><div class="projMedia"><img class="projImg" src="assets/sap-mm01.webp" alt="Demo de SAP con la transacción MM01 y el lote de materiales" loading="lazy"></div><div class="projInfo"><div class="projTop"><h3 class="projTitle">Automatización de materiales SAP</h3><div class="projActions"><a class="miniBtn" href="https://yospadilla.github.io/sap-material-master-automation-demo/" target="_blank" rel="noreferrer">Abrir demo interactiva ↗</a><a class="miniBtn" href="https://github.com/YosPadilla/sap-material-master-automation-demo" target="_blank" rel="noreferrer">GitHub</a></div></div><p class="projDesc">Automatización por lotes de creación y actualización de materiales, con validación de entradas y trazabilidad.</p><div class="projTags"><span class="tag tag--data">Python</span><span class="tag tag--data">SAP GUI Scripting</span><span class="tag tag--data">MM01 / MM02</span></div><button class="caseBtn" type="button" aria-expanded="false"><span>Caso de estudio</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="casePanel" hidden><div class="caseGrid"><div class="caseBlock"><h4>Contexto</h4><p>Proceso recurrente de mantenimiento de datos maestros en SAP.</p></div><div class="caseBlock"><h4>Mi aportación</h4><p>Desarrollé el flujo con Python y SAP GUI Scripting para MM01/MM02, con validación de datos, identificación de inconsistencias e interfaz gráfica. La referencia operativa fue de más de 100 materiales en aproximadamente 10 minutos, frente a 90 minutos manuales.</p></div><div class="caseBlock"><h4>Aplicación</h4><p>La demo pública reconstruye el proceso con datos ficticios y no se conecta a SAP.</p></div></div></div></div></article><article class="projectCard projectCard--featured" data-project data-title="Auditor de expedientes electrónicos" data-cats="automation"><div class="projMedia project-video-media"><div class="project-video-wrap">
  <video id="video-auditor" class="project-video" controls playsinline preload="none" poster="https://raw.githubusercontent.com/YosPadilla/electronic-customs-records-auditor-demo/main/docs/media/hero.webp" aria-label="Video de Auditor de expedientes">
  <source src="https://yospadilla.github.io/electronic-customs-records-auditor-demo/docs/media/electronic-customs-records-auditor-demo.mp4" type="video/mp4"><a href="https://yospadilla.github.io/electronic-customs-records-auditor-demo/docs/media/electronic-customs-records-auditor-demo.mp4">Abrir el video de Auditor de expedientes</a></video>
  <button class="project-play" type="button" data-play-video="video-auditor" aria-label="Reproducir demo de Auditor de expedientes"><span class="project-play__icon" aria-hidden="true">▶</span><span><strong>Reproducir demo</strong><small>Recorrido de la auditoría</small></span></button>
@@ -739,7 +744,7 @@
     </div>
   </dialog>
 
-  <script src="script.js?v=20261216-videos"></script>
+  <script src="script.js?v=20261229-identity"></script>
   <dialog id="certModal" class="certModal">
   <div class="certModal__inner">
     <button id="certClose" class="certModal__close" aria-label="Cerrar">×</button>
