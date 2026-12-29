@@ -48,7 +48,7 @@ try:
                     assert not page.locator("#mobileNav").is_visible()
                 page.locator("#proyectos").evaluate("(el) => el.scrollIntoView()")
                 page.locator('[data-filter="automation"]').click()
-                assert page.locator(".projectCard:visible").count() == 3
+                assert page.locator(".projectCard:visible").count() == 4
                 page.locator('[data-filter="all"]').click()
                 assert page.locator(".projectCard:visible").count() == 6
                 case = page.locator(".projectCard--featured .caseBtn").first
