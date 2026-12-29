@@ -2,8 +2,8 @@
 
 ## 2026-12-29 — Project motion experience
 - Added opt-in muted seven-second previews for the two existing real demo videos with local genuine posters, explicit pause, automatic pause offscreen, error fallback and reduced-motion handling.
-- Preserved the existing full-video and SAP demo links; initial preview playback uses the original remote recordings until physical optimized clips are verified.
-- Added a read-only artifact pipeline and offline encoder for silent optimized clips; passed encoder test with a disposable test pattern and simulated media-state checks.
+- Preserved the existing full-video and SAP demo links; local previews use real excerpts of record traceability and batch audit results; all original full-video links are retained.
+- Added a manual read-only artifact pipeline and offline encoder. Verified two actual 960×540 seven-second clips with no audio, 210,492 bytes combined, by artifact hash, ffprobe and frame review; passed simulated media-state checks.
 - Pinned browser CI to Ubuntu 24.04 after the first runner failed before tests on Ubuntu 26.04. Final browser and real-media acceptance pending.
 
 ## 2026-12-29 — Brand refinement

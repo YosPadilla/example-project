@@ -4,17 +4,12 @@ on:
     inputs:
       mlandse_start:
         description: 'Start of the mlandsE excerpt in seconds'
-        default: '0'
+        default: '110.83'
         required: true
       auditor_start:
         description: 'Start of the auditor excerpt in seconds'
-        default: '0'
+        default: '62.35'
         required: true
-  push:
-    branches: [main]
-    paths:
-      - 'tools/prepare_preview.py'
-      - '.github/workflows/prepare-previews.yml'
 permissions:
   contents: read
 jobs:
@@ -36,22 +31,11 @@ jobs:
           test "$(git hash-object "$RUNNER_TEMP/auditor.mp4")" = 398ec22816671ef602f793dd2acc3e8bd648820b
       - name: Encode silent seven-second excerpts for review
         env:
-          M_START: ${{ inputs.mlandse_start || '0' }}
-          A_START: ${{ inputs.auditor_start || '0' }}
+          M_START: ${{ inputs.mlandse_start || '110.83' }}
+          A_START: ${{ inputs.auditor_start || '62.35' }}
         run: |
           python tools/prepare_preview.py "$RUNNER_TEMP/mlandse.mp4" preview-artifacts/mlandse-preview.mp4 --start "$M_START"
           python tools/prepare_preview.py "$RUNNER_TEMP/auditor.mp4" preview-artifacts/auditor-preview.mp4 --start "$A_START"
-      - name: Sample later sections for visual selection
-        if: github.event_name == 'push'
-        run: |
-          for project in mlandse auditor; do
-            duration=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$RUNNER_TEMP/$project.mp4")
-            for percent in 20 40 60 80; do
-              start=$(awk -v d="$duration" -v p="$percent" 'BEGIN {printf "%.2f", (d-7)*p/100}')
-              echo "$project $percent% starts at $start seconds"
-              python tools/prepare_preview.py "$RUNNER_TEMP/$project.mp4" "preview-artifacts/$project-$percent.mp4" --start "$start"
-            done
-          done
       - uses: actions/upload-artifact@v4
         with:
           name: muted-project-previews
