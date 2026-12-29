@@ -13,32 +13,33 @@ Last updated: 2026-12-29 (Mexico City).
 - Browser, visual, JavaScript interaction and end-to-end tests are pending; do not claim runtime equivalence from checksum validation alone.
 - GitHub access and lab identity verified. No deployment or change to official site requested.
 
-## Phase 1 — implemented; browser acceptance pending
+## Phase 1 — implemented and scoped acceptance passed
 - Owner approved the Enterprise Blue identity on 2026-12-29. Updated the hero (name, stable value statement, animated focus), portrait frame, navigation, corporate palette, editorial project hierarchy, BI workspace, and shared component surfaces.
 - Kept the static stack, all previous navigation ids, project/demo/CV links, media URLs, six projects and six BI cases. The font stylesheet now requests Inter and Cormorant Garamond only. No new photos, video or business claims.
 - Added keyboard access for image galleries, a skip link, mobile-menu Escape, visible focus and reduced-motion handling (including typewriter and reveal). Filtered cards are hidden from keyboard navigation as well as visually.
 - Verified: baseline HTML/CSS/JS Git blob hashes before edits; all original link/resource references retained (except intentionally changed font stylesheet and CSS/JS cache keys); local assets and gallery paths resolve; JS syntax and CSS block balance; core palette contrast 5.17–16.86:1. DOM simulation against the real HTML structure passed filters, accordions, image navigation/keyboard, six BI tabs and views, mobile menu, contact prefill/copy, simulated media events, and motion preference changes.
-- Limitation: local Chromium executable was missing; real browser rendering at 360/768/1440px, actual media playback, external asset availability and comprehensive accessibility checks remain pending. The DOM simulation does not replace browser testing. GitHub Pages is disabled for the lab; no deployment performed.
-- Phase 1 is not yet accepted as complete. Review the updated lab in a real browser and fix any visual or interaction regressions before closing; do not start Phase 2 without owner approval.
+- Initial limitation: local Chromium executable was missing, so the initial phase relied on static/simulated QA. The later GitHub Actions browser run below passed responsive and interaction checks. GitHub Pages is disabled for the lab; no deployment performed.
 
 ## Phase 1 — follow-up
 - Owner requested public brand “Yoshio Padilla” (including YP monogram). Changed navigation, hero, title/social metadata and footer; retained legal full name in existing metadata and CV.
 - Added repeatable Playwright browser smoke checks at 360/768/1440px in both motion preferences and a read-only GitHub Actions workflow; no production deployment. First CI run failed before tests because ubuntu-latest used Ubuntu 26.04, unsupported by the pinned Playwright. Switched the workflow to Ubuntu 24.04 for retry. Local Chromium remains unavailable.
-- Owner approved beginning Phase 2 with browser review still pending. Preserve the Phase 1 acceptance caveat until screenshots and real-browser results are reviewed.
+- Owner approved beginning Phase 2 while browser review was pending. Subsequent browser run passed (see acceptance checkpoint below).
 
-## Phase 2 — motion implementation; browser acceptance pending
+## Phase 2 — implemented and scoped acceptance passed
 - Owner authorized Phase 2. Two existing real recordings (mlandsE and electronic customs records auditor) now have opt-in, silent seven-second excerpts, with automatic repetition only when reduced motion is off. Play/pause, cancel load, pause on offscreen/hidden/filter changes, and poster/error fallback supported. The original full-demo links remain available.
 - Video source is assigned on interaction, not on initial page load. Both genuine posters are local; mlandsE was encoded to a 1100px WebP (~30 KB), auditor original WebP (~12 KB). SAP remains its actual interactive demo and image; no fabricated video or project footage.
 - Two optimized source-derived local MP4s are integrated: mlandsE record traceability (110.83–117.83 s, 95,034 bytes), auditor batch summary (62.35–69.35 s, 115,458 bytes). Both are 960×540, 7.00 s, one video stream/no audio, 210,492 bytes combined. The excerpts were selected after comparing four later samples of each public original; the original introduction-only clips were rejected.
 - Reproducible, read-only manual artifact pipeline and encoder use pinned source recording commits and SHA verification. Source sample run [52591491481](https://github.com/YosPadilla/example-project/actions/runs/52591491481) succeeded; downloaded ZIP matched the published SHA-256 and selected clips passed ffprobe and frame review. No automatic commit or deployment.
-- Verified: static project/BI counts, prior hrefs/ids, exact deferred local sources and local posters; JS syntax; simulated DOM interactions including opt-in playback, pause, excerpt repeat/single-shot, filter/offscreen pause and error fallback. Browser smoke checks now use the actual optimized clips; real-browser visual and playback results remain pending.
-- Phase 2 implementation is present; final browser acceptance is not yet complete.
+- Verified: static project/BI counts, prior hrefs/ids, exact deferred local sources and local posters; JS syntax; simulated DOM interactions including opt-in playback, pause, excerpt repeat/single-shot, filter/offscreen pause and error fallback. Browser smoke checks use the actual optimized clips and passed in Chrome (see below).
+- Scoped browser acceptance: [run 52592298960](https://github.com/YosPadilla/example-project/actions/runs/52592298960), commit `86538c385cc6`, succeeded in all six combinations: 360/768/1440px and normal/reduced motion. The actual local clips played silently, repeated or stopped per the preference, and paused on scroll-away. Layout overflow, mobile menu, four automation projects, all six projects, accordion, gallery zoom/keyboard, six BI tabs/views and contact prefill passed; no JS page errors. Initial failures were environment setup and an incorrect test expectation (three automation cards instead of the actual four), not a change to project categories.
+- Reviewed all 18 generated screenshots (hero/project/BI at each width and motion setting). No layout clipping identified in the reviewed content; normal-motion captures can show transitions in progress. Artifact SHA-256 matched. CI intentionally blocks nonlocal network resources for reproducibility, so external BI images/icons/fonts are absent in these screenshots; their live availability, fully rendered online appearance, comprehensive accessibility and cross-browser audit are not certified. The original external URLs are retained; end-to-end external resource QA belongs to Phase 7.
+- Phase 1 and Phase 2 are closed for their scoped lab acceptance criteria. Production main still matches `4cf5992d5bc703fe9ac5c48f0c6dfddd116c9504`. No Phase 3 without owner approval.
 
 ## Next approved scope
-Phase 1/2 real-browser validation; review responsive screenshots and playback results. No Phase 3 or production deployment without approval.
+Await owner approval of Phase 3 (Business impact). No production deployment.
 
 ## Backlog
-- Phase 2: real-browser acceptance; obtain cleared SAP footage if desired.
+- Optional: obtain cleared SAP footage if desired; retain the working interactive demo meanwhile.
 - Phase 4: owner supplies real NASA Space Apps and HackMTY photos progressively; ASQ and other evidence only if available and approved.
 - Verify current professional/academic status and claims before changing public copy; no unsourced awards or certification.
 - Phase 7: confirm Pages deployment settings, run full QA, obtain separate production release approval.
