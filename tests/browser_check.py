@@ -21,7 +21,7 @@ try:
         assert len(probe["streams"]) == 1 and probe["streams"][0]["codec_type"] == "video", name
         assert abs(float(probe["format"]["duration"]) - 7) < .25 and clip.stat().st_size <= 1_500_000, name
     with sync_playwright() as p:
-        browser = p.chromium.launch()
+        browser = p.chromium.launch(executable_path=os.environ.get("QA_CHROMIUM"))
         for width in (360, 768, 1440):
             for motion in ("reduce", "no-preference"):
                 context = browser.new_context(viewport={"width": width, "height": 900}, reduced_motion=motion)
