@@ -1,0 +1,766 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Yoshio González | Business Intelligence, IA y Automatización</title>
+  <meta name="description" content="Yoshio Alberto González Padilla. Egresado de Ingeniería en Sistemas Computacionales, con experiencia en Business Intelligence, análisis de datos, automatización y aplicaciones empresariales." />
+  <meta property="og:title" content="Yoshio González | Datos, IA y Automatización">
+  <meta property="og:description" content="Yoshio Alberto González Padilla. Egresado de Ingeniería en Sistemas Computacionales, con experiencia en Business Intelligence, análisis de datos, automatización y aplicaciones empresariales.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://yospadilla.github.io/">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Cormorant+Garamond:wght@500;600;700&family=Outfit:wght@500;700;900&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css?v=20261216-videos-2" />
+
+  <link rel="canonical" href="https://yospadilla.github.io/">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Yoshio González | Business Intelligence, IA y Automatización">
+  <meta name="twitter:description" content="Proyectos de análisis de datos, automatización y aplicaciones empresariales. Experiencia en ventas, producción y comercio exterior.">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Person", "name": "Yoshio Alberto González Padilla", "url": "https://yospadilla.github.io/", "image": "https://yospadilla.github.io/assets/profile.png", "sameAs": ["https://www.linkedin.com/in/yoshio-padilla/", "https://github.com/YosPadilla"], "alumniOf": {"@type": "CollegeOrUniversity", "name": "TecNM — Instituto Tecnológico de Saltillo"}, "knowsAbout": ["Business Intelligence", "Análisis de datos", "Inteligencia artificial generativa", "Automatización de procesos", "Desarrollo de aplicaciones empresariales"], "subjectOf": {"@type": "DigitalDocument", "name": "Currículum de Yoshio Alberto González Padilla", "url": "https://yospadilla.github.io/assets/CV_Yoshio_Gonzalez_ES.pdf", "encodingFormat": "application/pdf"}}</script>
+</head>
+
+<body>
+  <div class="scrollProgressContainer">
+    <div class="scrollProgressBar" id="scrollBar"></div>
+    <div class="scrollProgressText" id="scrollText">0%</div>
+  </div>
+
+  <div class="bgFx" aria-hidden="true">
+    <div class="bgGlow bgGlow--a"></div>
+    <div class="bgGlow bgGlow--b"></div>
+    <div class="bgGrid"></div>
+    <div class="bgNoise"></div>
+  </div>
+
+  <header class="topbar">
+    <div class="wrap topbar__inner">
+      <a class="brand" href="#inicio" aria-label="Inicio">
+        <span class="brand__badge">YG</span>
+        <span class="brand__text">Yoshio González</span>
+      </a>
+
+      <nav class="nav">
+        <a class="nav__link" href="#proyectos">Proyectos</a>
+        <a class="nav__link" href="#power-bi">Power BI</a>
+        <a class="nav__link" href="#trayectoria">Trayectoria</a>
+        <a class="nav__link" href="#formacion">Formación</a>
+        <a class="nav__link" href="#contacto">Contacto</a>
+      </nav>
+
+      <div class="topbar__right">
+        <div class="social">
+          <a class="social__btn" href="https://www.linkedin.com/in/yoshio-padilla/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M4 3.5a2.5 2.5 0 1 0 0 5 2.5 2.5 0 0 0 0-5ZM2.5 21h3V9h-3v12Zm6 0h3v-6.4c0-1.7.3-3.3 2.4-3.3 2 0 2 1.9 2 3.4V21h3v-6.9c0-3.4-.7-6-4.7-6-1.9 0-3.1 1-3.6 1.9h-.1V9h-2.9v12Z"/></svg>
+          </a>
+          <a class="social__btn" href="https://github.com/YosPadilla" target="_blank" rel="noreferrer" aria-label="GitHub">
+            <svg viewBox="0 0 24 24" class="ico" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.2 19.5c.5.1.7-.2.7-.5v-1.8c-2.9.6-3.5-1.2-3.5-1.2-.5-1.2-1.1-1.5-1.1-1.5-.9-.6.1-.6.1-.6 1 .1 1.5 1 1.5 1 .9 1.5 2.4 1.1 3 .9.1-.6.4-1.1.7-1.3-2.3-.3-4.7-1.1-4.7-5A3.9 3.9 0 0 1 6.6 8.5c-.1-.3-.4-1.3.1-2.6 0 0 .9-.3 2.7 1A9.4 9.4 0 0 1 12 6.6c.8 0 1.6.1 2.4.3 1.8-1.2 2.7-1 2.7-1 .5 1.3.2 2.3.1 2.6a3.9 3.9 0 0 1 1 2.7c0 3.9-2.4 4.7-4.7 5 .4.3.7 1 .7 2v3c0 .3.2.6.7.5A10 10 0 0 0 12 2Z"/></svg>
+          </a>
+        </div>
+        <a class="btn btn--gold btn--sm" href="#contacto">Contacto</a>
+      </div>
+
+      <button class="burger" aria-label="Menú" aria-expanded="false" type="button">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <div class="mobileNav" id="mobileNav" hidden>
+      <a href="#proyectos">Proyectos</a>
+        <a class="nav__link" href="#power-bi">Power BI</a>
+      <a href="#trayectoria">Trayectoria</a>
+      <a href="#formacion">Formación</a>
+      <a href="#contacto">Contacto</a>
+    </div>
+  </header>
+
+  <main id="inicio">
+    <section class="hero wrap">
+      <div class="hero__left">
+        <div class="pill shinyPill fade-in-up delay-100">Ing. en Sistemas • Carrera concluida • Título en trámite</div>
+
+        <h1 class="hero__title fade-in-up delay-200">
+          Tecnología aplicada a <br />
+          <span class="txt-type" data-wait="2000" data-words='["Business Intelligence", "Inteligencia Artificial", "Análisis de Datos", "Procesos Empresariales"]'></span>
+          <span class="cursor">|</span>
+        </h1>
+
+        <p class="hero__subtitle fade-in-up delay-300">Soy Yoshio Alberto González Padilla, egresado de Ingeniería en Sistemas Computacionales. He participado en proyectos de ventas, producción y comercio exterior con Power BI, Python, SAP e IA generativa como herramienta de desarrollo. Combino esta experiencia tecnológica con gestión de inventarios, manufactura y supervisión de personal.</p>
+
+        <div class="hero__actions fade-in-up delay-500">
+          <a class="btn btn--gold" href="#proyectos">Explorar proyectos</a>
+          <a class="btn btn--ghost" href="assets/CV_Yoshio_Gonzalez_ES.pdf" download>Descargar CV · PDF</a>
+        </div>
+
+        <div class="metaRow fade-in-up delay-500">
+          <div class="metaItem holoCard">
+            <div class="holoContent">
+              <span class="metaIcon">
+                <svg viewBox="0 0 24 24" class="icoLine"><path d="M12 2a10 10 0 1 0 10 10A10 10 0 0 0 12 2Zm0 0c3 2.8 3 16.2 0 20M2 12h20M12 2a14 14 0 0 0 0 20" /></svg>
+              </span>
+              <div class="metaText">
+                <div class="metaLabel">Ciudadanía</div>
+                <div class="metaValue">México / Portugal <span class="metaMini">Autorización para trabajar en la UE</span></div>
+              </div>
+            </div>
+            <div class="holoBorder"></div>
+          </div>
+
+          <div class="metaItem holoCard">
+            <div class="holoContent">
+              <span class="metaIcon">
+                <svg viewBox="0 0 24 24" class="icoLine"><path d="M12 21s7-6 7-11a7 7 0 1 0-14 0c0 5 7 11 7 11Z"/><path d="M12 10.5a2.2 2.2 0 1 0 0-4.4 2.2 2.2 0 0 0 0 4.4Z"/></svg>
+              </span>
+              <div class="metaText">
+                <div class="metaLabel">Ubicación</div>
+                <div class="metaValue">Saltillo <span class="metaMini">/ Ramos</span></div>
+              </div>
+              <span class="ping" aria-hidden="true"></span>
+            </div>
+            <div class="holoBorder"></div>
+          </div>
+
+           <div class="metaItem holoCard">
+            <div class="holoContent">
+              <span class="metaIcon"><svg viewBox="0 0 24 24" class="icoLine"><path d="M2 12h20M2 12l5-5m-5 5 5 5"/></svg></span>
+              <div class="metaText">
+                <div class="metaLabel">Perfil</div>
+                <div class="metaValue">Datos, IA y Automatización</div>
+              </div>
+            </div>
+            <div class="holoBorder"></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__right fade-in-up delay-500">
+        <div class="halo" aria-hidden="true"></div>
+
+        <div class="hero__floatingIcons">
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Python-logo-notext.svg"
+               class="floatIcon floatIcon--1" alt="Python" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/c/cf/New_Power_BI_Logo.svg"
+               class="floatIcon floatIcon--2" alt="Power BI" />
+          <img src="https://upload.wikimedia.org/wikipedia/commons/2/29/Postgresql_elephant.svg"
+               class="floatIcon floatIcon--3" alt="SQL" />
+        </div>
+
+        <div class="portrait">
+          <img src="assets/profile.png" alt="Foto de Yoshio" />
+        </div>
+
+        <div class="radial" aria-hidden="true">
+          <div class="radial__core"></div>
+          <div class="radial__rays"></div>
+        </div>
+      </div>
+
+      <div class="scrollDown">
+        <div class="mouse">
+          <div class="wheel"></div>
+        </div>
+        <div class="scrollText">Scroll</div>
+      </div>
+    </section>
+
+    <div class="sectionLine" aria-hidden="true"></div>
+
+<section class="section wrap" id="proyectos" data-reveal>
+  <h2 class="section__title"><span class="titleDecor">/</span> Proyectos Destacados</h2>
+  <p class="section__subtitle">
+    Aplicaciones y automatizaciones que he desarrollado. Los seis casos analíticos se reúnen en la sección de Power BI.
+  </p>
+
+  <!-- Filtros -->
+  <div class="filterBar" role="tablist" aria-label="Filtros de proyectos">
+    <button class="filterBtn is-active" type="button" data-filter="all" role="tab" aria-selected="true">Todo</button>
+    <button class="filterBtn" type="button" data-filter="backend" role="tab" aria-selected="false">Backend</button>
+    <button class="filterBtn" type="button" data-filter="db" role="tab" aria-selected="false">Bases de Datos</button>
+    <button class="filterBtn" type="button" data-filter="bi" role="tab" aria-selected="false">Análisis</button>
+    <button class="filterBtn" type="button" data-filter="automation" role="tab" aria-selected="false">Automatización</button>
+    <button class="filterBtn" type="button" data-filter="iot" role="tab" aria-selected="false">IoT</button>
+    <span class="filterCount" id="filterCount" aria-live="polite"></span>
+  </div>
+
+  <div class="projectsStack"><article class="projectCard projectCard--flagship" data-project data-title="mlandsE · Residencia profesional" data-cats="automation db">
+  <div class="projMedia project-video-media"><div class="project-video-wrap">
+ <video id="video-mlandse" class="project-video" controls playsinline preload="none" poster="https://raw.githubusercontent.com/YosPadilla/mlandsE/main/docs/media/pantalla-principal.png" aria-label="Video de mlandsE">
+ <source src="https://raw.githubusercontent.com/YosPadilla/mlandsE/main/docs/media/mlandsE-demo-final-con-musica.mp4" type="video/mp4"><a href="https://raw.githubusercontent.com/YosPadilla/mlandsE/main/docs/media/mlandsE-demo-final-con-musica.mp4">Abrir el video de mlandsE</a></video>
+ <button class="project-play" type="button" data-play-video="video-mlandse" aria-label="Reproducir demo de mlandsE"><span class="project-play__icon" aria-hidden="true">▶</span><span><strong>Reproducir demo</strong><small>4:44 · Recorrido con música</small></span></button>
+ </div><p class="project-video-note">Video del proyecto · <a href="https://raw.githubusercontent.com/YosPadilla/mlandsE/main/docs/media/mlandsE-demo-final-con-musica.mp4" target="_blank" rel="noreferrer">Abrir video ↗</a></p><p class="project-video-error" role="status" hidden>No se pudo cargar el video. Puedes abrirlo con el enlace superior.</p></div><div class="projInfo"><p class="bi-eyebrow">Residencia profesional · Proyecto de titulación</p><h3 class="projTitle">mlandsE</h3><p class="projDesc">Diseñé y desarrollé una aplicación para conectar cada guía con sus documentos y la persona responsable. Levanté los requerimientos con Compras y Logística e integré registro, asignación, validación documental, avisos y reportes.</p><div class="projTags"><span class="tag">Power Apps · Power Fx</span><span class="tag">SharePoint</span><span class="tag">Power Automate</span></div><p class="stackHint">Alcance previsto: aproximadamente 30 usuarios. El repositorio explica la implementación y su evidencia.</p><div class="projActions"><a class="miniBtn" href="https://github.com/YosPadilla/mlandsE">Explorar proyecto</a><button class="miniBtn" type="button" data-play-video="video-mlandse">Reproducir video</button></div></div>
+</article><article class="projectCard" data-project data-title="Automatización de materiales SAP" data-cats="automation" data-images="assets/sap-mm01.webp"><div class="projMedia"><img class="projImg" src="assets/sap-mm01.webp" alt="Demo de SAP con la transacción MM01 y el lote de materiales" loading="lazy"></div><div class="projInfo"><div class="projTop"><h3 class="projTitle">Automatización de materiales SAP</h3><div class="projActions"><a class="miniBtn" href="https://yospadilla.github.io/sap-material-master-automation-demo/" target="_blank" rel="noreferrer">Abrir demo interactiva ↗</a><a class="miniBtn" href="https://github.com/YosPadilla/sap-material-master-automation-demo" target="_blank" rel="noreferrer">GitHub</a></div></div><p class="projDesc">Automatización por lotes de creación y actualización de materiales, con validación de entradas y trazabilidad.</p><div class="projTags"><span class="tag tag--data">Python</span><span class="tag tag--data">SAP GUI Scripting</span><span class="tag tag--data">MM01 / MM02</span></div><button class="caseBtn" type="button" aria-expanded="false"><span>Caso de estudio</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="casePanel" hidden><div class="caseGrid"><div class="caseBlock"><h4>Contexto</h4><p>Proceso recurrente de mantenimiento de datos maestros en SAP.</p></div><div class="caseBlock"><h4>Mi aportación</h4><p>Desarrollé el flujo con Python y SAP GUI Scripting para MM01/MM02, con validación de datos, identificación de inconsistencias e interfaz gráfica. La referencia operativa fue de más de 100 materiales en aproximadamente 10 minutos, frente a 90 minutos manuales.</p></div><div class="caseBlock"><h4>Aplicación</h4><p>La demo pública reconstruye el proceso con datos ficticios y no se conecta a SAP.</p></div></div></div></div></article><article class="projectCard" data-project data-title="Auditor de expedientes electrónicos" data-cats="automation"><div class="projMedia project-video-media"><div class="project-video-wrap">
+ <video id="video-auditor" class="project-video" controls playsinline preload="none" poster="https://raw.githubusercontent.com/YosPadilla/electronic-customs-records-auditor-demo/main/docs/media/hero.webp" aria-label="Video de Auditor de expedientes">
+ <source src="https://yospadilla.github.io/electronic-customs-records-auditor-demo/docs/media/electronic-customs-records-auditor-demo.mp4" type="video/mp4"><a href="https://yospadilla.github.io/electronic-customs-records-auditor-demo/docs/media/electronic-customs-records-auditor-demo.mp4">Abrir el video de Auditor de expedientes</a></video>
+ <button class="project-play" type="button" data-play-video="video-auditor" aria-label="Reproducir demo de Auditor de expedientes"><span class="project-play__icon" aria-hidden="true">▶</span><span><strong>Reproducir demo</strong><small>Recorrido de la auditoría</small></span></button>
+ </div><p class="project-video-note">Video del proyecto · <a href="https://yospadilla.github.io/electronic-customs-records-auditor-demo/docs/media/electronic-customs-records-auditor-demo.mp4" target="_blank" rel="noreferrer">Abrir video ↗</a></p><p class="project-video-error" role="status" hidden>No se pudo cargar el video. Puedes abrirlo con el enlace superior.</p></div><div class="projInfo"><div class="projTop"><h3 class="projTitle">Auditor de expedientes electrónicos</h3><div class="projActions"><a class="miniBtn" href="https://yospadilla.github.io/electronic-customs-records-auditor-demo/" target="_blank" rel="noreferrer">Ver proyecto</a><a class="miniBtn" href="https://github.com/YosPadilla/electronic-customs-records-auditor-demo" target="_blank" rel="noreferrer">GitHub</a></div></div><p class="projDesc">Inspección de archivos, clasificación de evidencias y cruce de referencias para generar reportes de excepciones.</p><div class="projTags"><span class="tag tag--data">Python</span><span class="tag tag--data">Excel</span><span class="tag tag--data">Validación documental</span></div><button class="caseBtn" type="button" aria-expanded="false"><span>Caso de estudio</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="casePanel" hidden><div class="caseGrid"><div class="caseBlock"><h4>Contexto</h4><p>Documentación distribuida en carpetas y archivos comprimidos que requiere revisión y seguimiento.</p></div><div class="caseBlock"><h4>Mi aportación</h4><p>Desarrollé herramientas en Python con OCR para recuperar, auditar, clasificar y conciliar documentos PDF, XML y archivos comprimidos. Mi contribución se enfoca en la reconstrucción documental del Anexo 24, con un universo de 457 expedientes de 2026.</p></div><div class="caseBlock"><h4>Aplicación</h4><p>Reconstrucción pública con 20 expedientes ficticios. Los casos ambiguos se envían a revisión.</p></div></div></div></div></article>
+
+    <!-- ========== PROYECTO 1 ========== -->
+    <article class="projectCard"
+      data-project
+      data-title="LabFlow - Gestión de Laboratorio"
+      data-cats="backend db"
+      data-images="assets/lab_01.jpeg,assets/lab_02.png,assets/lab_03.jpeg.png">
+
+      <div class="projMedia">
+        <div class="projCarousel">
+          <img class="projImg" src="assets/lab_01.jpeg" alt="LabFlow System" />
+
+          <button class="projArrow projArrow--prev" type="button" aria-label="Imagen anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18 9 12l6-6" /></svg>
+          </button>
+          <button class="projArrow projArrow--next" type="button" aria-label="Imagen siguiente">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6" /></svg>
+          </button>
+
+          <div class="projHUD">
+            <span class="projBadge">Oracle + Flask</span>
+            <span class="projCount">1 / 3</span>
+          </div>
+
+          <div class="projDots" aria-label="Indicadores de imagen"></div>
+        </div>
+      </div>
+
+      <div class="projInfo">
+        <div class="projTop">
+          <h3 class="projTitle">LabFlow - Sistema de Gestión</h3><a class="miniBtn" href="https://github.com/YosPadilla/Sistema-Elec-Analog-NOV2025-">Ver repositorio</a>
+          <div class="projActions">
+
+
+          </div>
+        </div>
+
+        <p class="projDesc">
+          Sistema integral para inventario y préstamos de laboratorio. Enfoque en trazabilidad, roles y control de operación.
+        </p>
+
+        <div class="projTags">
+          <span class="tag tag--py">Python (Flask)</span>
+          <span class="tag tag--sql">Oracle DB</span>
+          <span class="tag tag--data">Documentación</span>
+        </div>
+
+        <!-- KPIs tipo “pro” (sin inventar números) -->
+        <div class="kpiRow" aria-label="KPIs del proyecto">
+          <div class="kpi">
+            <div class="kpi__label">Métrica</div>
+            <div class="kpi__value">Trazabilidad</div>
+            <div class="kpi__hint">Activos / préstamos / responsables</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi__label">Métrica</div>
+            <div class="kpi__value">Consistencia</div>
+            <div class="kpi__hint">Reglas de negocio + validaciones</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi__label">Métrica</div>
+            <div class="kpi__value">Operación</div>
+            <div class="kpi__hint">Flujos estandarizados</div>
+          </div>
+        </div>
+
+        <button class="caseBtn" type="button" aria-expanded="false">
+          <span>Caso de estudio</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+        </button>
+
+        <div class="casePanel" hidden>
+          <div class="caseGrid">
+            <div class="caseBlock">
+              <h4>Contexto</h4>
+              <p>Control de inventario, préstamos y responsabilidades en un laboratorio; necesidad de registro confiable y auditable.</p>
+            </div>
+
+            <div class="caseBlock">
+              <h4>Mi rol</h4>
+              <ul>
+                <li>Diseño de flujo y reglas de operación.</li>
+                <li>Integración BD + endpoints + validaciones.</li>
+                <li>Documentación (casos de uso / evidencia).</li>
+              </ul>
+            </div>
+
+            <div class="caseBlock">
+              <h4>Stack</h4>
+              <div class="pillStack">
+                <span class="pill3">Oracle</span>
+                <span class="pill3">Flask</span>
+                <span class="pill3">SQL</span>
+                <span class="pill3">UI/UX</span>
+              </div>
+            </div>
+
+            <div class="caseBlock">
+              <h4>Qué lo hace “serio”</h4>
+              <ul>
+                <li>Roles / permisos</li>
+                <li>Validación de datos</li>
+                <li>Registros auditables</li>
+                <li>Flujos replicables</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+
+    <!-- ========== PROYECTO 2 ========== -->
+    <article class="projectCard"
+      data-project
+      data-title="Hotel Admin Desktop"
+      data-cats="db bi"
+      data-images="assets/hotel_01.png,assets/hotel_02.png,assets/hotel_03.png">
+
+      <div class="projMedia">
+        <div class="projCarousel">
+          <img class="projImg" src="assets/hotel_01.png" alt="Hotel Admin Desktop" />
+
+          <button class="projArrow projArrow--prev" type="button" aria-label="Imagen anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18 9 12l6-6" /></svg>
+          </button>
+          <button class="projArrow projArrow--next" type="button" aria-label="Imagen siguiente">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6" /></svg>
+          </button>
+
+          <div class="projHUD">
+            <span class="projBadge">Desktop App</span>
+            <span class="projCount">1 / 3</span>
+          </div>
+
+          <div class="projDots" aria-label="Indicadores de imagen"></div>
+        </div>
+      </div>
+
+      <div class="projInfo">
+        <div class="projTop">
+          <h3 class="projTitle">Hotel Admin Desktop</h3>
+          <div class="projActions">
+
+          </div>
+        </div>
+
+        <p class="projDesc">
+          Aplicación modular para administración de reservas, habitaciones y registros. Pensada para mantenimiento y crecimiento.
+        </p>
+
+        <div class="projTags">
+          <span class="tag tag--py">Python (PySide6)</span>
+          <span class="tag tag--sql">SQL</span>
+          <span class="tag tag--ui">Validación Datos</span>
+        </div>
+
+        <div class="kpiRow" aria-label="KPIs del proyecto">
+          <div class="kpi">
+            <div class="kpi__label">Métrica</div>
+            <div class="kpi__value">Integridad</div>
+            <div class="kpi__hint">Altas/bajas/edición controladas</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi__label">Métrica</div>
+            <div class="kpi__value">Mantenible</div>
+            <div class="kpi__hint">Arquitectura modular</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi__label">Métrica</div>
+            <div class="kpi__value">Escalable</div>
+            <div class="kpi__hint">Módulos por dominio</div>
+          </div>
+        </div>
+
+        <button class="caseBtn" type="button" aria-expanded="false">
+          <span>Caso de estudio</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+        </button>
+
+        <div class="casePanel" hidden>
+          <div class="caseGrid">
+            <div class="caseBlock">
+              <h4>Contexto</h4>
+              <p>Centralizar operaciones (reservas/habitaciones) con reglas claras y UI amigable para evitar errores.</p>
+            </div>
+            <div class="caseBlock">
+              <h4>Mi rol</h4>
+              <ul>
+                <li>Diseño de módulos y pantallas.</li>
+                <li>Validación de datos y consistencia.</li>
+                <li>Optimización de flujo de captura.</li>
+              </ul>
+            </div>
+            <div class="caseBlock">
+              <h4>Stack</h4>
+              <div class="pillStack">
+                <span class="pill3">PySide6</span>
+                <span class="pill3">SQL</span>
+                <span class="pill3">UX</span>
+              </div>
+            </div>
+            <div class="caseBlock">
+              <h4>Highlights</h4>
+              <ul>
+                <li>Flujos claros y repetibles</li>
+                <li>Reglas por módulo</li>
+                <li>Menos “captura a ojo”</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+
+    <!-- ========== PROYECTO 3 (IoT) ========== -->
+    <article class="projectCard"
+      data-project
+      data-title="IoT - Monitoreo y Reporte"
+      data-cats="iot automation"
+      data-images="assets/iot_01.png">
+
+      <div class="projMedia">
+        <div class="projCarousel">
+          <img class="projImg" src="assets/iot_01.png" alt="Proyecto IoT" />
+
+          <button class="projArrow projArrow--prev" type="button" aria-label="Imagen anterior">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18 9 12l6-6" /></svg>
+          </button>
+          <button class="projArrow projArrow--next" type="button" aria-label="Imagen siguiente">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6" /></svg>
+          </button>
+
+          <div class="projHUD">
+            <span class="projBadge">IoT + Reporte</span>
+            <span class="projCount">1 / 1</span>
+          </div>
+
+          <div class="projDots" aria-label="Indicadores de imagen"></div>
+        </div>
+      </div>
+
+      <div class="projInfo">
+        <div class="projTop">
+          <h3 class="projTitle">IoT - Monitoreo y Reporte</h3>
+          <div class="projActions">
+
+          </div>
+        </div>
+
+        <p class="projDesc">
+          Integración de sensores + captura + exportación de reportes. Orientado a automatizar medición y evidencia.
+        </p>
+
+        <div class="projTags">
+          <span class="tag tag--data">Reporte</span>
+          <span class="tag tag--ui">Dashboard</span>
+          <span class="tag tag--py">Python</span>
+        </div>
+
+        <div class="kpiRow" aria-label="KPIs del proyecto">
+          <div class="kpi">
+            <div class="kpi__label">Métrica</div>
+            <div class="kpi__value">Automático</div>
+            <div class="kpi__hint">Captura + exportación</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi__label">Métrica</div>
+            <div class="kpi__value">Evidencia</div>
+            <div class="kpi__hint">Reportes repetibles</div>
+          </div>
+          <div class="kpi">
+            <div class="kpi__label">Métrica</div>
+            <div class="kpi__value">Monitoreo</div>
+            <div class="kpi__hint">Seguimiento continuo</div>
+          </div>
+        </div>
+
+        <button class="caseBtn" type="button" aria-expanded="false">
+          <span>Caso de estudio</span>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" /></svg>
+        </button>
+
+        <div class="casePanel" hidden>
+          <div class="caseGrid">
+            <div class="caseBlock">
+              <h4>Contexto</h4>
+              <p>Se necesitaba medir/registrar y generar evidencia sin depender de captura manual.</p>
+            </div>
+            <div class="caseBlock">
+              <h4>Mi rol</h4>
+              <ul>
+                <li>Integración de lectura/captura.</li>
+                <li>Generación de reporte/export.</li>
+                <li>Presentación visual (dashboard).</li>
+              </ul>
+            </div>
+            <div class="caseBlock">
+              <h4>Stack</h4>
+              <div class="pillStack">
+                <span class="pill3">IoT</span>
+                <span class="pill3">Python</span>
+                <span class="pill3">CSV/PDF</span>
+              </div>
+            </div>
+            <div class="caseBlock">
+              <h4>Acción</h4>
+              <p></p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </article>
+
+  </div>
+</section>
+
+    <div class="sectionLine" aria-hidden="true"></div>
+
+    <section class="section wrap bi-section" id="power-bi" data-reveal>
+ <p class="bi-eyebrow">Business Intelligence / 06 casos</p><h2 class="section__title">Datos para entender la operación</h2><p class="section__subtitle">Desarrollé análisis para ventas, producción, logística y aduanas. Selecciona un caso para recorrer sus vistas, entender mi aportación y consultar la lógica de los indicadores.</p>
+ <div class="bi-workspace"><div class="bi-selector" role="tablist" aria-label="Casos de Power BI" aria-orientation="vertical"><button class="bi-tab" id="bi-tab-sales" type="button" role="tab" aria-controls="bi-panel-sales" aria-selected="true" tabindex="0" data-bi-tab="sales"><span class="bi-tab__number">01</span><span><small>Ventas</small>Sales Performance</span><span aria-hidden="true">↗</span></button><button class="bi-tab" id="bi-tab-production" type="button" role="tab" aria-controls="bi-panel-production" aria-selected="false" tabindex="-1" data-bi-tab="production"><span class="bi-tab__number">02</span><span><small>Producción</small>Production Performance</span><span aria-hidden="true">↗</span></button><button class="bi-tab" id="bi-tab-expedite" type="button" role="tab" aria-controls="bi-panel-expedite" aria-selected="false" tabindex="-1" data-bi-tab="expedite"><span class="bi-tab__number">03</span><span><small>Logística</small>Expedite Control</span><span aria-hidden="true">↗</span></button><button class="bi-tab" id="bi-tab-freight" type="button" role="tab" aria-controls="bi-panel-freight" aria-selected="false" tabindex="-1" data-bi-tab="freight"><span class="bi-tab__number">04</span><span><small>Logística</small>Freight Cost</span><span aria-hidden="true">↗</span></button><button class="bi-tab" id="bi-tab-mlandse" type="button" role="tab" aria-controls="bi-panel-mlandse" aria-selected="false" tabindex="-1" data-bi-tab="mlandse"><span class="bi-tab__number">05</span><span><small>Aduanas</small>mlandsE Analytics</span><span aria-hidden="true">↗</span></button><button class="bi-tab" id="bi-tab-pedimentos" type="button" role="tab" aria-controls="bi-panel-pedimentos" aria-selected="false" tabindex="-1" data-bi-tab="pedimentos"><span class="bi-tab__number">06</span><span><small>Aduanas</small>Pedimentos Control</span><span aria-hidden="true">↗</span></button></div><div class="bi-stage"><article class="bi-panel" id="bi-panel-sales" role="tabpanel" aria-labelledby="bi-tab-sales" tabindex="0" data-bi-panel="sales">
+ <div class="bi-panel__heading"><div><p class="bi-eyebrow">Ventas / Power BI</p><h3>Sales Performance</h3></div><span class="bi-sample">Datos sintéticos</span></div>
+ <p class="bi-question">Comparar el plan con las ventas sin ocultar faltantes.</p>
+ <div class="bi-screen"><button class="bi-zoom" type="button" aria-label="Ampliar captura de Sales Performance"><img src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/sales-performance/images/overview.png" alt="Sales Performance · Resumen · Datos sintéticos" loading="lazy" decoding="async"><span>Ampliar captura ↗</span></button></div>
+ <div class="bi-views" role="group" aria-label="Vistas de Sales Performance"><button type="button" class="bi-view is-active" aria-pressed="true" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/sales-performance/images/overview.png" data-caption="Sales Performance · Resumen · Datos sintéticos">Resumen</button><button type="button" class="bi-view" aria-pressed="false" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/sales-performance/images/customers.png" data-caption="Sales Performance · Clientes y artículos · Datos sintéticos">Clientes y artículos</button><button type="button" class="bi-view" aria-pressed="false" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/sales-performance/images/weekly.png" data-caption="Sales Performance · Semanal · Datos sintéticos">Semanal</button><button type="button" class="bi-view" aria-pressed="false" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/sales-performance/images/quality.png" data-caption="Sales Performance · Calidad · Datos sintéticos">Calidad</button><button type="button" class="bi-view" aria-pressed="false" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/sales-performance/images/filtered.png" data-caption="Sales Performance · Vista filtrada · Datos sintéticos">Vista filtrada</button></div><p class="bi-caption" aria-live="polite">Sales Performance · Resumen · Datos sintéticos</p>
+ <div class="bi-context"><div><h4>Mi aportación</h4><p>Preparé el flujo de datos y el análisis mensual y semanal para localizar brechas por cliente y número de parte. Separé dólares de unidades y añadí una vista de calidad para revisar las incidencias antes de interpretar el resultado.</p></div><div><h4>Indicadores</h4><p>Cumplimiento · brecha neta · faltante acumulado</p><div class="bi-resources"><a href="https://github.com/YosPadilla/business-intelligence-analytics/tree/main/sales-performance">Caso de estudio ↗</a><a href="https://github.com/YosPadilla/business-intelligence-analytics/tree/main/sales-performance/model/measures.dax">Ver DAX ↗</a></div></div></div>
+ <noscript><p>Capturas: <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/sales-performance/images/overview.png">Resumen</a> <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/sales-performance/images/customers.png">Clientes y artículos</a> <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/sales-performance/images/weekly.png">Semanal</a> <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/sales-performance/images/quality.png">Calidad</a> <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/sales-performance/images/filtered.png">Vista filtrada</a> </p></noscript></article><article class="bi-panel" id="bi-panel-production" role="tabpanel" aria-labelledby="bi-tab-production" tabindex="0" data-bi-panel="production">
+ <div class="bi-panel__heading"><div><p class="bi-eyebrow">Producción / Power BI</p><h3>Production Performance</h3></div><span class="bi-sample">Datos sintéticos</span></div>
+ <p class="bi-question">Distinguir una desviación de producción de una falla de captura.</p>
+ <div class="bi-screen"><button class="bi-zoom" type="button" aria-label="Ampliar captura de Production Performance"><img src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/production-performance/images/overview.png" alt="Production Performance · Resumen · Datos sintéticos" loading="lazy" decoding="async"><span>Ampliar captura ↗</span></button></div>
+ <div class="bi-views" role="group" aria-label="Vistas de Production Performance"><button type="button" class="bi-view is-active" aria-pressed="true" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/production-performance/images/overview.png" data-caption="Production Performance · Resumen · Datos sintéticos">Resumen</button><button type="button" class="bi-view" aria-pressed="false" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/production-performance/images/models.png" data-caption="Production Performance · Clientes y modelos · Datos sintéticos">Clientes y modelos</button><button type="button" class="bi-view" aria-pressed="false" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/production-performance/images/weekly.png" data-caption="Production Performance · Semanal · Datos sintéticos">Semanal</button><button type="button" class="bi-view" aria-pressed="false" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/production-performance/images/quality.png" data-caption="Production Performance · Calidad · Datos sintéticos">Calidad</button><button type="button" class="bi-view" aria-pressed="false" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/production-performance/images/filtered.png" data-caption="Production Performance · Vista filtrada · Datos sintéticos">Vista filtrada</button></div><p class="bi-caption" aria-live="polite">Production Performance · Resumen · Datos sintéticos</p>
+ <div class="bi-context"><div><h4>Mi aportación</h4><p>Construí la comparación entre plan y real reportado por modelo y periodo. Los indicadores operativos utilizan los registros clasificados como utilizables; la vista de calidad conserva por separado los casos en revisión y excluidos.</p></div><div><h4>Indicadores</h4><p>Cumplimiento · unidades · calidad de captura</p><div class="bi-resources"><a href="https://github.com/YosPadilla/business-intelligence-analytics/tree/main/production-performance">Caso de estudio ↗</a><a href="https://github.com/YosPadilla/business-intelligence-analytics/tree/main/production-performance/model/measures.dax">Ver DAX ↗</a></div></div></div>
+ <noscript><p>Capturas: <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/production-performance/images/overview.png">Resumen</a> <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/production-performance/images/models.png">Clientes y modelos</a> <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/production-performance/images/weekly.png">Semanal</a> <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/production-performance/images/quality.png">Calidad</a> <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/production-performance/images/filtered.png">Vista filtrada</a> </p></noscript></article><article class="bi-panel" id="bi-panel-expedite" role="tabpanel" aria-labelledby="bi-tab-expedite" tabindex="0" data-bi-panel="expedite">
+ <div class="bi-panel__heading"><div><p class="bi-eyebrow">Logística / Power BI</p><h3>Expedite Control</h3></div><span class="bi-sample">Datos sintéticos</span></div>
+ <p class="bi-question">Dar seguimiento al costo y la documentación de fletes urgentes.</p>
+ <div class="bi-screen"><button class="bi-zoom" type="button" aria-label="Ampliar captura de Expedite Control"><img src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/supply-chain/expedite-control/images/overview.png" alt="Expedite Control · Resumen · Datos sintéticos" loading="lazy" decoding="async"><span>Ampliar captura ↗</span></button></div>
+ <div class="bi-views" role="group" aria-label="Vistas de Expedite Control"><button type="button" class="bi-view is-active" aria-pressed="true" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/supply-chain/expedite-control/images/overview.png" data-caption="Expedite Control · Resumen · Datos sintéticos">Resumen</button><button type="button" class="bi-view" aria-pressed="false" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/supply-chain/expedite-control/images/filtered.png" data-caption="Expedite Control · Vista filtrada · Datos sintéticos">Vista filtrada</button></div><p class="bi-caption" aria-live="polite">Expedite Control · Resumen · Datos sintéticos</p>
+ <div class="bi-context"><div><h4>Mi aportación</h4><p>Reuní costo, facturación y disponibilidad de rastreo en una misma consulta. Separé los importes por moneda para revisar el gasto sin perder el contexto de cada embarque.</p></div><div><h4>Indicadores</h4><p>Costo por moneda · sin facturar · sin rastreo</p><div class="bi-resources"><a href="https://github.com/YosPadilla/business-intelligence-analytics/tree/main/supply-chain/expedite-control">Caso de estudio ↗</a><a href="https://github.com/YosPadilla/business-intelligence-analytics/tree/main/supply-chain/expedite-control/model/measures.dax">Ver DAX ↗</a></div></div></div>
+ <noscript><p>Capturas: <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/supply-chain/expedite-control/images/overview.png">Resumen</a> <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/supply-chain/expedite-control/images/filtered.png">Vista filtrada</a> </p></noscript></article><article class="bi-panel" id="bi-panel-freight" role="tabpanel" aria-labelledby="bi-tab-freight" tabindex="0" data-bi-panel="freight">
+ <div class="bi-panel__heading"><div><p class="bi-eyebrow">Logística / Power BI</p><h3>Freight Cost</h3></div><span class="bi-sample">Datos sintéticos</span></div>
+ <p class="bi-question">Entender qué explica el gasto logístico de un periodo.</p>
+ <div class="bi-screen"><button class="bi-zoom" type="button" aria-label="Ampliar captura de Freight Cost"><img src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/supply-chain/freight-cost/images/overview.png" alt="Freight Cost · Resumen · Datos sintéticos" loading="lazy" decoding="async"><span>Ampliar captura ↗</span></button></div>
+ <div class="bi-views" role="group" aria-label="Vistas de Freight Cost"><button type="button" class="bi-view is-active" aria-pressed="true" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/supply-chain/freight-cost/images/overview.png" data-caption="Freight Cost · Resumen · Datos sintéticos">Resumen</button><button type="button" class="bi-view" aria-pressed="false" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/supply-chain/freight-cost/images/filtered.png" data-caption="Freight Cost · Vista filtrada · Datos sintéticos">Vista filtrada</button></div><p class="bi-caption" aria-live="polite">Freight Cost · Resumen · Datos sintéticos</p>
+ <div class="bi-context"><div><h4>Mi aportación</h4><p>Organicé la consulta por cliente, transportista, cuenta y operación. El modelo conserva el detalle de transacciones y un desglose por concepto con su propio nivel de detalle.</p></div><div><h4>Indicadores</h4><p>Gasto total · entradas y salidas · transacciones</p><div class="bi-resources"><a href="https://github.com/YosPadilla/business-intelligence-analytics/tree/main/supply-chain/freight-cost">Caso de estudio ↗</a><a href="https://github.com/YosPadilla/business-intelligence-analytics/tree/main/supply-chain/freight-cost/model/measures.dax">Ver DAX ↗</a></div></div></div>
+ <noscript><p>Capturas: <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/supply-chain/freight-cost/images/overview.png">Resumen</a> <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/supply-chain/freight-cost/images/filtered.png">Vista filtrada</a> </p></noscript></article><article class="bi-panel" id="bi-panel-mlandse" role="tabpanel" aria-labelledby="bi-tab-mlandse" tabindex="0" data-bi-panel="mlandse">
+ <div class="bi-panel__heading"><div><p class="bi-eyebrow">Aduanas / Power BI</p><h3>mlandsE Analytics</h3></div><span class="bi-sample">Datos sintéticos</span></div>
+ <p class="bi-question">Priorizar guías y reconocer dónde se concentra la operación.</p>
+ <div class="bi-screen"><button class="bi-zoom" type="button" aria-label="Ampliar captura de mlandsE Analytics"><img src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/customs-analytics/mlands-e/images/overview.png" alt="mlandsE Analytics · Resumen · Datos sintéticos" loading="lazy" decoding="async"><span>Ampliar captura ↗</span></button></div>
+ <div class="bi-views" role="group" aria-label="Vistas de mlandsE Analytics"><button type="button" class="bi-view is-active" aria-pressed="true" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/customs-analytics/mlands-e/images/overview.png" data-caption="mlandsE Analytics · Resumen · Datos sintéticos">Resumen</button><button type="button" class="bi-view" aria-pressed="false" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/customs-analytics/mlands-e/images/filtered.png" data-caption="mlandsE Analytics · Vista filtrada · Datos sintéticos">Vista filtrada</button></div><p class="bi-caption" aria-live="polite">mlandsE Analytics · Resumen · Datos sintéticos</p>
+ <div class="bi-context"><div><h4>Mi aportación</h4><p>Complementé la aplicación mlandsE con una vista analítica por aduana, cliente y transportista. El análisis permite acotar las guías abiertas, en despacho y pendientes por tomar.</p></div><div><h4>Indicadores</h4><p>Guías abiertas · en despacho · pendientes</p><div class="bi-resources"><a href="https://github.com/YosPadilla/business-intelligence-analytics/tree/main/customs-analytics/mlands-e">Caso de estudio ↗</a><a href="https://github.com/YosPadilla/business-intelligence-analytics/tree/main/customs-analytics/mlands-e/model/measures.dax">Ver DAX ↗</a></div></div></div>
+ <noscript><p>Capturas: <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/customs-analytics/mlands-e/images/overview.png">Resumen</a> <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/customs-analytics/mlands-e/images/filtered.png">Vista filtrada</a> </p></noscript></article><article class="bi-panel" id="bi-panel-pedimentos" role="tabpanel" aria-labelledby="bi-tab-pedimentos" tabindex="0" data-bi-panel="pedimentos">
+ <div class="bi-panel__heading"><div><p class="bi-eyebrow">Aduanas / Power BI</p><h3>Pedimentos Control</h3></div><span class="bi-sample">Datos sintéticos</span></div>
+ <p class="bi-question">Relacionar los pagos aduanales con sus conceptos y proyectos.</p>
+ <div class="bi-screen"><button class="bi-zoom" type="button" aria-label="Ampliar captura de Pedimentos Control"><img src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/customs-analytics/pedimentos-control/images/overview.png" alt="Pedimentos Control · Resumen · Datos sintéticos" loading="lazy" decoding="async"><span>Ampliar captura ↗</span></button></div>
+ <div class="bi-views" role="group" aria-label="Vistas de Pedimentos Control"><button type="button" class="bi-view is-active" aria-pressed="true" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/customs-analytics/pedimentos-control/images/overview.png" data-caption="Pedimentos Control · Resumen · Datos sintéticos">Resumen</button><button type="button" class="bi-view" aria-pressed="false" data-src="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/customs-analytics/pedimentos-control/images/filtered.png" data-caption="Pedimentos Control · Vista filtrada · Datos sintéticos">Vista filtrada</button></div><p class="bi-caption" aria-live="polite">Pedimentos Control · Resumen · Datos sintéticos</p>
+ <div class="bi-context"><div><h4>Mi aportación</h4><p>Organicé los pagos y su desglose para pasar del importe agregado al pedimento. Separé las tablas de pagos y conceptos para evitar sumar dos veces el total al analizar sus cargos.</p></div><div><h4>Indicadores</h4><p>Total pagado · pedimentos · desglose de cargos</p><div class="bi-resources"><a href="https://github.com/YosPadilla/business-intelligence-analytics/tree/main/customs-analytics/pedimentos-control">Caso de estudio ↗</a><a href="https://github.com/YosPadilla/business-intelligence-analytics/tree/main/customs-analytics/pedimentos-control/model/measures.dax">Ver DAX ↗</a></div></div></div>
+ <noscript><p>Capturas: <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/customs-analytics/pedimentos-control/images/overview.png">Resumen</a> <a href="https://raw.githubusercontent.com/YosPadilla/business-intelligence-analytics/080019829fe9924b0752a02e410d11fc17094825/customs-analytics/pedimentos-control/images/filtered.png">Vista filtrada</a> </p></noscript></article></div></div><p class="bi-note">Las capturas públicas utilizan datos sintéticos. El visor permite explorar imágenes del informe; los filtros de Power BI y las medidas se documentan en el repositorio.</p>
+ </section>
+
+    <section class="section wrap" id="trayectoria" data-reveal>
+      <h2 class="section__title"><span class="titleDecor">/</span> Trayectoria & Liderazgo</h2>
+      <p class="section__subtitle">Mi experiencia operativa complementa mi perfil de ingeniería, aportando disciplina y gestión.</p>
+
+      <div class="timeline"><div class="timeline__item"><div class="timeline__date">Ene 2026 — Actualidad</div><div class="timeline__content glassCard"><h3>Systems Intern - Cumplimiento Aduanal</h3><span class="timeline__org">ML&amp;S México · Arteaga, Coahuila</span><p>Desde Finanzas y Control de Gestión (Finance &amp; Controlling) desarrollo proyectos para Finanzas, Producción, Logística, Compras y Comercio Exterior.</p>
+<ul class="experience-points">
+<li><strong>Datos y BI.</strong> Implementé procesos ETL con Python, Excel, SharePoint, Power Query y Power BI, con indicadores DAX, validación, conciliación y controles de integridad SHA-256. Evalué 17,075 registros de producción en laboratorio.</li>
+<li><strong>SAP.</strong> Automaticé MM01/MM02 mediante Python y SAP GUI Scripting, con validación de entradas e interfaz gráfica. La referencia operativa fue de más de 100 materiales en aproximadamente 10 minutos, frente a 90 minutos manuales.</li>
+<li><strong>Documentación aduanal.</strong> Colaboré en la reconstrucción documental del Anexo 24 desde el análisis de datos. Desarrollé herramientas con OCR para recuperar, auditar, clasificar y conciliar PDF, XML, ZIP y RAR sobre un universo de 457 expedientes de 2026.</li>
+<li><strong>Aplicaciones.</strong> Diseñé y desarrollé mlandsE con Power Apps, Power Fx, SharePoint y Power Automate. Levanté requerimientos con Compras y Logística; su alcance previsto es de aproximadamente 30 usuarios.</li>
+</ul><p class="experience-note">Las cifras distinguen una prueba de laboratorio, una referencia operativa y un alcance previsto de usuarios.</p></div></div><div class="timeline__item"><div class="timeline__date">Ene 2021 — Oct 2025</div><div class="timeline__content glassCard"><h3>Diseñador y operador CNC</h3><span class="timeline__org">Mueblerías López</span><p>Desarrollé entre 25 y 30 diseños mensuales, con estimación de materiales y costos. Reduje determinados trabajos de corte de una jornada a dos horas y combiné diseño técnico, manufactura y coordinación de entregas.</p></div></div><div class="timeline__item"><div class="timeline__date">May — Sep 2020</div><div class="timeline__content glassCard"><h3>Supervisor de materiales</h3><span class="timeline__org">Phoenix de México</span><p>Coordiné a 10–12 operadores y la recepción de aproximadamente 30 tarimas diarias. Gestioné inventarios mediante FIFO, Excel y ERP en un proyecto de suministros sanitarios.</p></div></div><div class="timeline__item"><div class="timeline__date">Jun 2016 — May 2020</div><div class="timeline__content glassCard"><h3>Subgerente de tienda</h3><span class="timeline__org">Coppel</span><p>Lideré a seis colaboradores y gestioné un inventario de aproximadamente 250 productos. Di seguimiento a metas mensuales de ventas de 200,000 a 350,000 MXN y capacité a aproximadamente 30 empleados.</p></div></div><div class="timeline__item"><div class="timeline__date">Desde 2025</div><div class="timeline__content glassCard"><h3>Coordinador de Vinculación y Logística</h3><span class="timeline__org">ASQ · Capítulo estudiantil</span><p>He participado en la vinculación con la industria y en la coordinación de iniciativas y equipos estudiantiles.</p></div></div></div></section>
+
+    <div class="sectionLine" aria-hidden="true"></div>
+
+    <section class="section wrap" id="formacion" data-reveal><h2 class="section__title">Formación académica</h2><div class="academic-list"><article><p class="bi-eyebrow">Egreso · Diciembre de 2026</p><h3>Ingeniería en Sistemas Computacionales</h3><p>TecNM · Instituto Tecnológico de Saltillo</p><p class="muted">Carrera concluida · Título en trámite.</p></article><article><p class="bi-eyebrow">Ingreso confirmado · Enero 2027 — Diciembre 2028</p><h3>Maestría en Inteligencia Artificial</h3><p>TecNM · Instituto Tecnológico de Nuevo León</p><p class="muted">Modalidad en línea con flexibilidad horaria. Inicio académico: enero de 2027.</p></article></div></section><div class="sectionLine" aria-hidden="true"></div><section class="section wrap" id="certificados" data-reveal>
+  <h2 class="section__title"><span class="titleDecor">/</span> Formación complementaria</h2>
+  <p class="section__subtitle">
+    Programas y cursos que complementan mi formación técnica y profesional.
+  </p>
+
+  <div class="certGrid"><article class="certCard"><div class="certHead"><div class="certMeta"><h4 class="certTitle">Frontend asistido con IA</h4><div class="certSub"><span class="certOrg">DEV.F y Bécalos</span><span class="certYear">· 2024</span></div></div></div></article><article class="certCard"><div class="certHead"><div class="certMeta"><h4 class="certTitle">Ruta Logística MX · Anexo 24</h4><div class="certSub"><span class="certOrg">Secretaría de Economía</span><span class="certYear">· 2025</span></div></div></div></article><article class="certCard"><div class="certHead"><div class="certMeta"><h4 class="certTitle">Networking Basics</h4><div class="certSub"><span class="certOrg">Cisco Networking Academy</span><span class="certYear">· 2024</span></div></div></div></article><article class="certCard"><div class="certHead"><div class="certMeta"><h4 class="certTitle">Santander Skills Business</h4><div class="certSub"><span class="certOrg">Harvard Business Publishing</span><span class="certYear">· 2023</span></div></div></div></article><article class="certCard"><div class="certHead"><div class="certMeta"><h4 class="certTitle">SAP Learning Hub · Student Edition</h4><div class="certSub"><span class="certOrg">SAP S/4HANA y ERP</span><span class="certYear">· En curso · 2026</span></div></div></div></article></div><p class="certNote">Idiomas: español nativo · inglés B2 certificado · chino mandarín básico. Ciudadanía mexicana y portuguesa: autorización para trabajar en la Unión Europea sin patrocinio migratorio.</p>
+</section>
+
+    <div class="sectionLine" aria-hidden="true"></div>
+
+    <section class="section wrap" id="skills" data-reveal>
+    <p class="bi-eyebrow">Tecnología y transformación digital</p>
+    <h2 class="section__title"><span class="titleDecor">/</span> Competencias técnicas y empresariales</h2>
+    <p class="section__subtitle">
+        Me interesa aplicar tecnología e inteligencia artificial para resolver necesidades empresariales, mejorar procesos y facilitar decisiones. Estas competencias reúnen lo que aplico en proyectos y lo que sigo desarrollando en mi formación.
+    </p>
+
+    <div class="stackGrid"><div class="stackCard"><div class="stackTop"><h4>Business Intelligence y datos</h4></div><div class="stackPills"><span class="pill2">Power BI</span><span class="pill2">DAX</span><span class="pill2">Power Query (M)</span><span class="pill2">Python</span><span class="pill2">SQL / Oracle SQL</span><span class="pill2">Excel</span><span class="pill2">ETL</span><span class="pill2">Modelado de datos</span><span class="pill2">KPIs</span><span class="pill2">Calidad y conciliación</span></div><p class="stackHint">Utilizo estas herramientas para preparar información y construir indicadores con contexto.</p></div><div class="stackCard"><div class="stackTop"><h4>Inteligencia Artificial</h4></div><div class="stackPills"><span class="pill2">IA generativa</span><span class="pill2">LLMs</span><span class="pill2">Desarrollo asistido por IA</span><span class="pill2">Diseño de prompts</span><span class="pill2">Fundamentos de Machine Learning</span></div><p class="stackHint">Uso la IA generativa como herramienta de desarrollo. Mi formación en Machine Learning es introductoria y continuará en el posgrado.</p></div><div class="stackCard"><div class="stackTop"><h4>Automatización y aplicaciones</h4></div><div class="stackPills"><span class="pill2">SAP ERP</span><span class="pill2">SAP GUI Scripting</span><span class="pill2">Power Apps</span><span class="pill2">Power Fx</span><span class="pill2">Power Automate</span><span class="pill2">Office Scripts</span><span class="pill2">SharePoint / Lists</span><span class="pill2">OCR</span></div><p class="stackHint">Desarrollo herramientas para procesos empresariales y conecto la captura, validación y consulta de información.</p></div><div class="stackCard"><div class="stackTop"><h4>Gestión y procesos</h4></div><div class="stackPills"><span class="pill2">Levantamiento de requerimientos</span><span class="pill2">Liderazgo</span><span class="pill2">Inventarios</span><span class="pill2">Colaboración interdepartamental</span><span class="pill2">Gestión de proyectos</span><span class="pill2">Mejora de procesos</span></div><p class="stackHint">Mi experiencia operativa me ayuda a entender necesidades antes de proponer una solución técnica.</p></div></div>
+<div class="ctaStrip">
+        <div class="ctaStrip__text">
+        <strong>¿Quieres ver evidencia?</strong> Puedo compartir repositorios, capturas y documentación por proyecto.
+        </div>
+        <a class="btn btn--gold btn--sm" href="#contacto">Hablemos</a>
+    </div>
+    </section>
+
+
+    <div class="sectionLine" aria-hidden="true"></div>
+
+    <section class="section wrap" id="contacto" data-reveal>
+    <h2 class="section__title"><span class="titleDecor">/</span> Contacto</h2>
+    <p class="section__subtitle">Abierto a proyectos y oportunidades en datos, automatización y desarrollo de soluciones. Saltillo / Ramos Arizpe / Arteaga.</p>
+
+    <div class="contactGrid">
+
+        <!-- Columna izquierda: Acciones rápidas + copia -->
+        <aside class="contactCard">
+        <div class="contactCard__top">
+            <div class="contactCard__title">Acciones rápidas</div>
+            <div class="contactCard__mini">Conversemos sobre el proyecto o la oportunidad que tienes en mente.</div>
+        </div>
+
+        <div class="contactRows">
+            <div class="contactRow">
+            <div class="contactRow__left">
+                <span class="contactK">Email</span>
+                <a class="contactV" href="mailto:yoshio99@live.com.mx">yoshio99@live.com.mx</a>
+            </div>
+            <button class="copyBtn" type="button" data-copy="yoshio99@live.com.mx" aria-label="Copiar email">Copiar</button>
+            </div>
+
+            <div class="contactRow">
+            <div class="contactRow__left">
+                <span class="contactK">Tel.</span>
+                <a class="contactV" href="tel:+528444484848">+52 844 448 4848</a>
+            </div>
+            <button class="copyBtn" type="button" data-copy="+528444484848" aria-label="Copiar teléfono">Copiar</button>
+            </div>
+
+            <div class="contactRow">
+            <div class="contactRow__left">
+                <span class="contactK">WhatsApp</span>
+                <a class="contactV" target="_blank" rel="noreferrer"
+                href="https://wa.me/528444484848?text=Hola%20Yoshio,%20vi%20tu%20portafolio%20y%20me%20gustar%C3%ADa%20contactarte%20por%20una%20oportunidad.">
+                Enviar mensaje
+                </a>
+            </div>
+            <span class="contactPill">Rápido</span>
+            </div>
+        </div>
+
+        <div class="contactQuick">
+            <a class="miniBtn" href="assets/CV_Yoshio_Gonzalez_ES.pdf" download>Descargar CV · Español</a>
+
+            <a class="miniBtn miniBtn--ghost" href="https://www.linkedin.com/in/yoshio-padilla/" target="_blank" rel="noreferrer">
+            LinkedIn
+            </a>
+
+            <a class="miniBtn miniBtn--ghost" href="https://github.com/YosPadilla" target="_blank" rel="noreferrer">
+            GitHub
+            </a>
+        </div>
+
+        <div class="contactFoot">
+            <div class="contactFoot__hint">
+            También puedes contactarme por LinkedIn o consultar mis proyectos en GitHub.
+            </div>
+        </div>
+        </aside>
+
+        <!-- Columna derecha: Formulario -->
+        <article class="contactCard contactCard--form">
+        <div class="contactCard__top">
+            <div class="contactCard__title">Envíame un mensaje</div>
+            <div class="contactCard__mini">Escribe tu mensaje y continúa en tu aplicación de correo.</div>
+        </div>
+
+        <form id="contactForm" class="contactForm" novalidate>
+            <div class="formGrid">
+            <div class="field">
+                <label class="label" for="cfName">Nombre</label>
+                <input id="cfName" class="input" type="text" name="name" placeholder="Tu nombre" required />
+            </div>
+
+            <div class="field">
+                <label class="label" for="cfEmail">Correo</label>
+                <input id="cfEmail" class="input" type="email" name="email" placeholder="tu@correo.com" required />
+            </div>
+            </div>
+
+            <div class="field">
+            <label class="label" for="cfSubject">Asunto</label>
+            <input id="cfSubject" class="input" type="text" name="subject" placeholder="Ej. Oportunidad profesional / Proyecto" required />
+            </div>
+
+            <div class="field">
+            <label class="label" for="cfMsg">Mensaje</label>
+            <textarea id="cfMsg" class="textarea" name="message" rows="6" placeholder="Cuéntame el contexto y cómo puedo ayudarte." required></textarea>
+            </div>
+
+            <div class="formActions">
+            <button class="btn btn--gold" type="submit">Enviar mensaje</button>
+            <button class="btn btn--ghost" type="button" id="prefillBtn">Mensaje rápido</button>
+            </div>
+
+            <div class="formFinePrint">
+            Al enviar, se abrirá tu app de correo con el mensaje armado.
+            </div>
+        </form>
+        </article>
+
+    </div>
+    </section>
+
+    <footer class="footer wrap">
+      <span>© <span id="year"></span> Yoshio González</span>
+      <span class="muted">Hecho con código, café y disciplina.</span>
+    </footer>
+  </main>
+
+  <!-- Lightbox PRO -->
+  <dialog id="imageModal" class="lightbox" aria-label="Visor de imágenes">
+    <div class="lightbox__content" role="document">
+      <button id="closeModal" class="lightbox__close" aria-label="Cerrar (Esc)" type="button">×</button>
+
+      <button id="lightboxPrev" class="lightbox__nav lightbox__nav--prev" type="button" aria-label="Imagen anterior (←)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18 9 12l6-6" /></svg>
+      </button>
+
+      <img id="lightboxImg" src="" alt="Vista ampliada" />
+
+      <button id="lightboxNext" class="lightbox__nav lightbox__nav--next" type="button" aria-label="Imagen siguiente (→)">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6" /></svg>
+      </button>
+
+      <div class="lightbox__hud" aria-hidden="true">
+        <span id="lightboxMeta" class="lightbox__meta">Galería</span>
+        <span id="lightboxCount" class="lightbox__count">1 / 1</span>
+      </div>
+
+      <p id="lightboxCaption" class="lightbox__caption">Esc para cerrar • ← → para navegar</p>
+    </div>
+  </dialog>
+
+  <script src="script.js?v=20261216-videos"></script>
+  <dialog id="certModal" class="certModal">
+  <div class="certModal__inner">
+    <button id="certClose" class="certModal__close" aria-label="Cerrar">×</button>
+
+    <div class="certModal__head">
+      <div>
+        <div id="certModalTitle" class="certModal__title">Certificado</div>
+        <div id="certModalMeta" class="certModal__meta">Institución · Año</div>
+      </div>
+      <a id="certModalVerify" class="miniBtn" href="#" target="_blank" rel="noreferrer">Verificar</a>
+    </div>
+
+    <div class="certModal__viewer">
+      <iframe id="certFrame" title="Vista del certificado" loading="lazy"></iframe>
+    </div>
+
+    <div class="certModal__hint">
+      Tip: Si no carga el PDF por el navegador, abre el archivo en una pestaña nueva o usa imagen (PNG/JPG).
+    </div>
+  </div>
+</dialog>
+<div id="toast" class="toast" aria-live="polite" aria-atomic="true"></div>
+</body>
+</html>
