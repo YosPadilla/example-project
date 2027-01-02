@@ -3,7 +3,7 @@
 ## 2027-01-02 — Business impact
 - Clarify project needs, contribution, method and evidence: mlandsE functional scope, SAP operational benchmark, auditor synthetic batch; distinguish intended reach and capabilities from measured outcomes.
 - Add six BI decision-support statements based on public case documentation, retain project media and controls, and document claim boundaries.
-- Extended browser tests to cover six case panels, three evidence blocks and six decision statements; static integrity checks passed, browser acceptance pending.
+- Extended browser tests to cover six case panels, three evidence blocks and six decision statements. Both runs passed all six viewport/motion configurations; removed unnecessary backdrop blur on the opaque filter bar after reviewing the first desktop screenshot and verified the final result in run 53266141204. External resource/release QA remains scoped to Phase 7.
 
 ## 2026-12-29 — Project motion experience
 - Added opt-in muted seven-second previews for the two existing real demo videos with local genuine posters, explicit pause, automatic pause offscreen, error fallback and reduced-motion handling.
