@@ -51,10 +51,28 @@ try:
                 assert page.locator(".projectCard:visible").count() == 4
                 page.locator('[data-filter="all"]').click()
                 assert page.locator(".projectCard:visible").count() == 6
-                case = page.locator(".projectCard--featured .caseBtn").first
-                case.click()
-                assert case.get_attribute("aria-expanded") == "true"
-                case.click()
+                # Each project must expose its own evidence/case without losing existing accordion behavior.
+                assert page.locator(".impact-evidence").count() == 3
+                for key, terms in (
+                    ("mlandse", ("7", "4", "alcance")),
+                    ("sap", ("89%", "90 min", "10 min", "Referencia operativa")),
+                    ("auditor", ("20", "12", "5", "2", "1", "datos sintéticos")),
+                ):
+                    evidence = page.locator(f'[data-impact="{key}"]')
+                    content = evidence.inner_text().lower()
+                    assert all(term.lower() in content for term in terms), (key, content)
+                    evidence.scroll_into_view_if_needed()
+                    assert evidence.evaluate("(el) => el.scrollWidth <= el.clientWidth + 1"), (key, width)
+                    evidence.screenshot(path=str(ARTIFACTS / f"impact-{key}-{width}-{motion}.png"))
+                cases = page.locator(".projectCard .caseBtn")
+                assert cases.count() == 6
+                for case in cases.all():
+                    case.click()
+                    assert case.get_attribute("aria-expanded") == "true"
+                    assert page.locator(".projectCard .casePanel:visible").count() == 1
+                    case.click()
+                    assert case.get_attribute("aria-expanded") == "false"
+                    assert page.locator(".projectCard .casePanel:visible").count() == 0
                 gallery = page.locator("[data-project][data-images]").filter(has=page.locator(".projArrow--next")).first
                 old = gallery.locator(".projImg").get_attribute("src")
                 gallery.locator(".projArrow--next").click()
@@ -63,7 +81,7 @@ try:
                 assert page.locator("#imageModal").evaluate("(el) => el.open")
                 page.keyboard.press("Escape")
                 assert not page.locator("#imageModal").evaluate("(el) => el.open")
-                page.locator("#proyectos").evaluate("(el) => el.scrollIntoView()")
+                page.locator("#proyectos").evaluate("(el) => el.scrollIntoView({behavior: 'instant'})")
                 page.screenshot(path=str(ARTIFACTS / f"projects-{width}-{motion}.png"))
                 tabs = page.locator("[data-bi-tab]")
                 assert tabs.count() == 6
@@ -72,6 +90,9 @@ try:
                     panel = page.locator("[data-bi-panel]:visible")
                     assert panel.count() == 1
                     assert panel.get_attribute("data-bi-panel") == tab.get_attribute("data-bi-tab")
+                    decision = panel.locator(".bi-decision")
+                    assert decision.is_visible() and len(decision.inner_text()) > 45
+                    assert decision.evaluate("(el) => el.scrollWidth <= el.clientWidth + 1")
                     views = panel.locator(".bi-view")
                     if views.count() > 1:
                         views.nth(1).click()
@@ -82,7 +103,7 @@ try:
                 tabs.first.click()
                 tabs.first.press("ArrowRight")
                 assert tabs.nth(1).get_attribute("aria-selected") == "true"
-                page.locator("#power-bi").evaluate("(el) => el.scrollIntoView()")
+                page.locator("#power-bi").evaluate("(el) => el.scrollIntoView({behavior: 'instant'})")
                 page.screenshot(path=str(ARTIFACTS / f"bi-{width}-{motion}.png"))
                 page.locator("#prefillBtn").click()
                 assert page.locator("#cfMsg").input_value()
@@ -112,7 +133,7 @@ try:
                     page.evaluate("window.scrollTo({top: 0, behavior: 'instant'})")
                     page.wait_for_function(f"document.querySelector('{selector}').paused")
                 assert not errors, errors
-                print(f"PASS: {width}px, {motion}; layout, navigation, projects, gallery, six BI tabs, contact, both optimized previews")
+                print(f"PASS: {width}px, {motion}; layout, navigation, projects, gallery, six project cases, six BI decisions/tabs, evidence blocks, contact, both optimized previews")
                 context.close()
         browser.close()
 finally:

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2027-01-02 — Business impact
+- Clarify project needs, contribution, method and evidence: mlandsE functional scope, SAP operational benchmark, auditor synthetic batch; distinguish intended reach and capabilities from measured outcomes.
+- Add six BI decision-support statements based on public case documentation, retain project media and controls, and document claim boundaries.
+- Extended browser tests to cover six case panels, three evidence blocks and six decision statements; static integrity checks passed, browser acceptance pending.
+
 ## 2026-12-29 — Project motion experience
 - Added opt-in muted seven-second previews for the two existing real demo videos with local genuine posters, explicit pause, automatic pause offscreen, error fallback and reduced-motion handling.
 - Preserved the existing full-video and SAP demo links; local previews use real excerpts of record traceability and batch audit results; all original full-video links are retained.

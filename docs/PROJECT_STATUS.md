@@ -1,6 +1,6 @@
 # Project status
 
-Last updated: 2026-12-29 (Mexico City).
+Last updated: 2027-01-02 (Mexico City).
 
 - Lab: `YosPadilla/example-project`, branch `main`.
 - Production (read only): `YosPadilla/YosPadilla.github.io`, branch `main`.
@@ -35,8 +35,14 @@ Last updated: 2026-12-29 (Mexico City).
 - Reviewed all 18 generated screenshots (hero/project/BI at each width and motion setting). No layout clipping identified in the reviewed content; normal-motion captures can show transitions in progress. Artifact SHA-256 matched. CI intentionally blocks nonlocal network resources for reproducibility, so external BI images/icons/fonts are absent in these screenshots; their live availability, fully rendered online appearance, comprehensive accessibility and cross-browser audit are not certified. The original external URLs are retained; end-to-end external resource QA belongs to Phase 7.
 - Phase 1 and Phase 2 are closed for their scoped lab acceptance criteria. Production main still matches `4cf5992d5bc703fe9ac5c48f0c6dfddd116c9504`. No Phase 3 without owner approval.
 
+## Phase 3 — business impact implementation; browser acceptance pending
+- Owner authorized Phase 3 on 2027-01-02. Added evidence blocks to mlandsE, SAP automation and customs records auditor, with clear separation between functional scope, approximate operational benchmark and synthetic demo results.
+- Each of the six projects now exposes a case study. The three earlier academic/technical cases retain qualitative capabilities instead of misleading metric labels. Added a decision-support explanation to each of the six BI cases, based on its pinned public documentation; all original views, links and synthetic-data labels remain.
+- Source and claim boundaries: [IMPACT_EVIDENCE.md](IMPACT_EVIDENCE.md). No new confidential information or unverified savings. The existing SAP benchmark is harmonized to approximately 100 materials.
+- Static checks passed: all original href/src/poster/data-src/data-images/preview references (except the CSS cache key), IDs, categories, 6 projects and 6 BI tabs preserved; local assets resolve; 6 case panels, 3 impact blocks, 6 BI decisions, no eager video sources; JavaScript syntax unchanged and valid. Expanded real-browser smoke checks; final CI result and visual review pending.
+
 ## Next approved scope
-Await owner approval of Phase 3 (Business impact). No production deployment.
+Finish Phase 3 browser acceptance; await owner approval of Phase 4 after acceptance. No production deployment.
 
 ## Backlog
 - Optional: obtain cleared SAP footage if desired; retain the working interactive demo meanwhile.

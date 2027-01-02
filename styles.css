@@ -1511,3 +1511,35 @@ body {
 .project-video-error { color: #F7CF96; }
 @media (prefers-reduced-motion: reduce) { .project-play, .project-video-poster { transition: none; } }
 [data-play-video][hidden] { display: none; }
+
+/* Phase 3 — evidence and decision support; no additional motion or media. */
+.impact-evidence {
+  display: grid; gap: 11px; min-width: 0; padding: 16px;
+  border: 1px solid #385F8D; border-left: 3px solid var(--cyan);
+  border-radius: 10px; background: var(--surface-deep);
+}
+.impact-label { margin: 0; color: var(--muted); font: 600 11px/1.5 Inter,sans-serif; letter-spacing: .055em; text-transform: uppercase; }
+.impact-numbers { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 12px; }
+.impact-numbers > div { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.impact-numbers strong, .impact-headline strong { color: #8ED8FF; font: 700 clamp(1.8rem,3.4vw,2.5rem)/1.15 Inter,sans-serif; font-variant-numeric: tabular-nums; }
+.impact-numbers span, .impact-headline { color: var(--text); font-size: 14px; line-height: 1.5; }
+.impact-headline { display: flex; align-items: baseline; flex-wrap: wrap; gap: 5px 9px; margin: 0; }
+.impact-note { color: var(--muted); font-size: 12px; line-height: 1.6; margin: 0; }
+.impact-comparison { display: grid; gap: 7px; }
+.impact-comparison > div { display: grid; grid-template-columns: minmax(0,82px) minmax(0,1fr) max-content; gap: 8px; align-items: center; font-size: 12px; color: var(--muted); }
+.impact-comparison strong { color: var(--text); font-variant-numeric: tabular-nums; }
+.impact-track { height: 7px; border-radius: 6px; background: #203752; overflow: hidden; }
+.impact-fill { display: block; height: 100%; border-radius: inherit; }
+.impact-fill--manual { width: 100%; background: #91A4BC; }
+.impact-fill--auto { width: 11.111%; background: #38BDF8; }
+.impact-status { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 6px 12px; }
+.impact-status > span { font-size: 12px; color: var(--muted); }
+.impact-status strong { color: var(--text); font-size: 16px; font-variant-numeric: tabular-nums; }
+.impact-source { color: #8ED8FF; display: inline-block; margin-top: 9px; font-size: 12px; text-underline-offset: 3px; }
+.bi-decision { padding: 12px 15px; margin: 0 0 16px; border-left: 3px solid var(--cyan); border-radius: 0 8px 8px 0; background: #142F4B; }
+.bi-decision h4 { margin: 0 0 5px; color: #8ED8FF; font-size: 12px; font-weight: 600; }
+.bi-decision p { color: var(--text); font-size: 13px; line-height: 1.6; margin: 0; }
+@media (max-width: 580px) {
+  .impact-evidence { padding: 12px; }
+  .impact-comparison > div { grid-template-columns: 76px minmax(0,1fr) max-content; gap: 5px; }
+}
