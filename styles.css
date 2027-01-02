@@ -1390,7 +1390,7 @@ body {
 .section__title { display: block; font-size: clamp(2.2rem, 4vw, 3.3rem); line-height: 1.1; color: var(--text); background: none; -webkit-text-fill-color: currentColor; margin-top: 0; letter-spacing: -.025em; }
 .titleDecor { color: var(--cyan); }
 .section__subtitle { font-size: 16px; line-height: 1.65; color: var(--muted); }
-.filterBar { background: var(--surface-deep); border-color: var(--border); border-radius: 12px; gap: 8px; padding: 12px; }
+.filterBar { background: var(--surface-deep); border-color: var(--border); border-radius: 12px; gap: 8px; padding: 12px; backdrop-filter: none; }
 .filterBtn { background: transparent; border-color: #385673; border-radius: 7px; min-height: 40px; }
 .filterBtn.is-active { background: #183D72; border-color: #6397ED; color: white; box-shadow: none; }
 .filterCount { color: var(--muted); font-weight: 500; }

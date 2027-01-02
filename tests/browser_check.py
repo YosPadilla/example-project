@@ -82,6 +82,10 @@ try:
                 page.keyboard.press("Escape")
                 assert not page.locator("#imageModal").evaluate("(el) => el.open")
                 page.locator("#proyectos").evaluate("(el) => el.scrollIntoView({behavior: 'instant'})")
+                # Wait for painting after scrolling and the prior lightbox/accordion transitions.
+                page.wait_for_timeout(250)
+                assert page.locator(".filterBtn:visible").count() == 6
+                assert page.locator(".filterBar").evaluate("(el) => getComputedStyle(el).backdropFilter === 'none'")
                 page.screenshot(path=str(ARTIFACTS / f"projects-{width}-{motion}.png"))
                 tabs = page.locator("[data-bi-tab]")
                 assert tabs.count() == 6
